@@ -1,0 +1,5 @@
+export { HomePage, PainBasicsPage } from './pages/HomeBasics'
+export { SignalPage, TypesPage, PersistentPage } from './pages/SciencePages'
+export { TreatmentPage } from './pages/TreatmentPage'
+export { ToolkitPage, TalkPage } from './pages/ToolsPages'
+export { SafetyPage, FaqPage, SourcesPage } from './pages/SafetySources'
