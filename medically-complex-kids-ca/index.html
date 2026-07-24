@@ -1,0 +1,1424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#e8eef2" />
+<meta name="referrer" content="no-referrer" />
+<meta name="description" content="A plain-language guide for California families of children with medical complexity: Medi-Cal, waivers, home nursing, getting paid to care for your child, and a resource directory." />
+<title>Medically Complex Kids California — A plain-language guide for families</title>
+<style>
+/* ============================================================
+   DESIGN SYSTEM — coastal blues + warm sand neutrals
+   Mobile-first. WCAG 2.1 AA. System font stack. No trackers.
+   ============================================================ */
+:root{
+  /* palette */
+  --sand-50:#faf7f1;
+  --sand-100:#f3ecdf;
+  --sand-200:#e9dfcb;
+  --sand-300:#d8c9ac;
+  --ink:#1f2a30;          /* body text on light — ~13:1 on sand-50 */
+  --ink-soft:#3d4c54;     /* secondary text — ~8:1 on sand-50 */
+  --sea-900:#123647;
+  --sea-800:#194a5f;
+  --sea-700:#1f5c76;      /* primary — ~5.6:1 on white */
+  --sea-600:#276b86;
+  --sea-500:#3a83a0;
+  --sea-100:#dcebf1;
+  --sea-50:#eef5f8;
+  --coast:#0f5b6e;        /* link — ~6.4:1 on sand-50 */
+  --coast-dark:#0a4150;
+  --sun-700:#9a5b12;      /* warm accent for callouts — AA on sand */
+  --sun-100:#f7e9d2;
+  --leaf-700:#3f6d3a;     /* success/entitlement accent */
+  --leaf-50:#e9f1e6;
+  --alert-700:#8a3324;    /* denial/warning accent — AA */
+  --alert-50:#f8e7e2;
+  --line:#ddd2bd;
+  --white:#ffffff;
+  --focus:#0a4150;
+
+  --maxw:70rem;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 1px 2px rgba(18,54,71,.06),0 6px 22px rgba(18,54,71,.09);
+  --shadow-sm:0 1px 2px rgba(18,54,71,.08);
+  --font: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,"Noto Sans",sans-serif;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:var(--font);
+  font-size:1.0625rem;      /* 17px base */
+  line-height:1.65;
+  color:var(--ink);
+  background:var(--sand-50);
+  overflow-wrap:break-word;
+}
+h1,h2,h3,h4{line-height:1.22;color:var(--sea-900);margin:0 0 .5em}
+h1{font-size:1.85rem;letter-spacing:-.01em}
+h2{font-size:1.4rem;margin-top:1.9rem}
+h3{font-size:1.14rem;margin-top:1.5rem;color:var(--sea-800)}
+p{margin:0 0 1rem}
+a{color:var(--coast);text-decoration:underline;text-underline-offset:2px}
+a:hover{color:var(--coast-dark)}
+ul,ol{margin:0 0 1rem;padding-left:1.35rem}
+li{margin:.35rem 0}
+strong{color:var(--sea-900)}
+abbr{text-decoration:none}
+
+/* visible focus for everyone */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,[tabindex]:focus-visible{
+  outline:3px solid var(--focus);
+  outline-offset:2px;
+  border-radius:4px;
+}
+
+/* skip link */
+.skip{
+  position:absolute;left:.5rem;top:-4rem;
+  background:var(--sea-900);color:#fff;padding:.7rem 1rem;border-radius:8px;
+  z-index:100;text-decoration:none;transition:top .15s;
+}
+.skip:focus{top:.5rem;color:#fff}
+
+/* ---------- layout ---------- */
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.reading{max-width:44rem}
+
+/* ---------- header / nav ---------- */
+header.site{
+  background:linear-gradient(180deg,var(--sea-50),var(--sand-50));
+  border-bottom:1px solid var(--line);
+  position:sticky;top:0;z-index:40;
+  backdrop-filter:saturate(1.1) blur(2px);
+}
+.bar{display:flex;align-items:center;gap:.7rem;min-height:60px;padding:.4rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--sea-900);font-weight:800;letter-spacing:-.01em}
+.brand:hover{color:var(--sea-900)}
+.brand .logo{flex:0 0 auto}
+.brand .name{font-size:1.02rem;line-height:1.1}
+.brand .name small{display:block;font-weight:600;font-size:.72rem;color:var(--ink-soft);letter-spacing:.02em}
+.nav-toggle{
+  margin-left:auto;display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--white);border:1px solid var(--line);color:var(--sea-900);
+  font:inherit;font-weight:700;font-size:.95rem;padding:.55rem .8rem;border-radius:10px;cursor:pointer;
+  min-height:44px;
+}
+.nav-toggle:hover{background:var(--sea-50)}
+nav.primary{display:none}
+nav.primary.open{display:block;padding:.4rem 0 1rem}
+nav.primary ul{list-style:none;margin:0;padding:0;display:grid;gap:.15rem}
+nav.primary .group-label{
+  font-size:.74rem;text-transform:uppercase;letter-spacing:.08em;color:var(--ink-soft);
+  font-weight:800;margin:.9rem 0 .2rem;padding:0 .2rem;
+}
+nav.primary a{
+  display:block;text-decoration:none;color:var(--sea-900);font-weight:600;
+  padding:.6rem .6rem;border-radius:9px;min-height:44px;
+}
+nav.primary a:hover{background:var(--sea-50)}
+nav.primary a[aria-current="page"]{background:var(--sea-100);color:var(--sea-900);box-shadow:inset 3px 0 0 var(--coast)}
+
+@media(min-width:960px){
+  .nav-toggle{display:none}
+  nav.primary{display:block !important;margin-left:auto}
+  nav.primary ul{grid-auto-flow:column;gap:.1rem;align-items:center}
+  nav.primary .group-label{display:none}
+  nav.primary li.top > a{padding:.5rem .6rem}
+  /* on desktop we render a compact top-level menu; full map lives in footer + menu page */
+}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(120% 90% at 12% -10%, var(--sea-100) 0%, rgba(220,235,241,0) 55%),
+    linear-gradient(180deg,var(--sea-50),var(--sand-50));
+  border-bottom:1px solid var(--line);
+  padding:2.2rem 0 1.6rem;
+}
+.hero h1{font-size:2rem;max-width:22ch}
+.hero p.lede{font-size:1.16rem;color:var(--ink-soft);max-width:52ch;margin-bottom:1.2rem}
+
+/* ---------- content ---------- */
+main{padding:1.6rem 0 3rem;min-height:60vh}
+.page-intro{color:var(--ink-soft);font-size:1.12rem;max-width:52ch}
+
+/* cards / paths */
+.grid{display:grid;gap:1rem}
+@media(min-width:640px){.grid.cols-2{grid-template-columns:1fr 1fr}.grid.cols-3{grid-template-columns:repeat(3,1fr)}}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.15rem 1.2rem;box-shadow:var(--shadow-sm);
+}
+.card h3{margin-top:0}
+.path-card{display:block;text-decoration:none;color:inherit;transition:transform .12s,box-shadow .12s,border-color .12s}
+.path-card:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--sea-300)}
+.path-card .eyebrow{display:inline-flex;align-items:center;gap:.4rem;font-weight:800;color:var(--coast);font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;margin-bottom:.35rem}
+.path-card h3{color:var(--sea-900);font-size:1.08rem}
+.path-card p{margin:0;color:var(--ink-soft);font-size:.98rem}
+.path-card .go{display:inline-block;margin-top:.6rem;font-weight:700;color:var(--coast)}
+
+/* callouts */
+.callout{border-radius:var(--radius);padding:1rem 1.1rem;margin:1.3rem 0;border:1px solid;border-left-width:5px}
+.callout p:last-child{margin-bottom:0}
+.callout .lbl{font-weight:800;display:block;margin-bottom:.2rem}
+.callout.key{background:var(--sea-50);border-color:var(--sea-300)}
+.callout.tip{background:var(--sun-100);border-color:#e6c99a}
+.callout.tip .lbl{color:var(--sun-700)}
+.callout.win{background:var(--leaf-50);border-color:#bcd6b6}
+.callout.win .lbl{color:var(--leaf-700)}
+.callout.warn{background:var(--alert-50);border-color:#e6b6ab}
+.callout.warn .lbl{color:var(--alert-700)}
+
+/* definition chip for acronyms */
+.def{background:var(--sand-100);border:1px solid var(--line);border-radius:8px;padding:.05rem .35rem;font-weight:600;white-space:nowrap}
+
+/* program page skeleton */
+.prog section{margin-top:1.6rem}
+.prog .skeleton-h{display:flex;align-items:center;gap:.55rem;margin-top:1.9rem}
+.prog .skeleton-h .num{
+  flex:0 0 auto;width:1.7rem;height:1.7rem;border-radius:50%;
+  background:var(--sea-700);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+ol.steps{counter-reset:step;list-style:none;padding-left:0}
+ol.steps > li{
+  position:relative;padding:.1rem 0 .9rem 2.6rem;margin:0;
+}
+ol.steps > li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:0;top:0;width:1.8rem;height:1.8rem;border-radius:50%;
+  background:var(--sea-100);color:var(--sea-900);font-weight:800;display:grid;place-items:center;font-size:.95rem;
+  border:1px solid var(--sea-300);
+}
+ol.steps > li:not(:last-child)::after{
+  content:"";position:absolute;left:.9rem;top:1.9rem;bottom:.1rem;width:2px;background:var(--sea-100);
+}
+
+/* official links list */
+.links-list{list-style:none;padding:0}
+.links-list li{margin:.5rem 0;padding-left:1.4rem;position:relative}
+.links-list li::before{content:"↗";position:absolute;left:0;color:var(--coast);font-weight:800}
+
+/* meta row */
+.meta{font-size:.9rem;color:var(--ink-soft);margin-top:2rem;border-top:1px solid var(--line);padding-top:.9rem}
+.reviewed{display:inline-block;background:var(--sand-100);border:1px solid var(--line);border-radius:999px;padding:.2rem .7rem;font-weight:600;font-size:.85rem}
+
+/* breadcrumb / back */
+.crumbs{font-size:.9rem;color:var(--ink-soft);margin-bottom:.4rem}
+.crumbs a{color:var(--coast)}
+
+/* on-page contents */
+.onpage{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1.1rem;margin:1.2rem 0}
+.onpage strong{display:block;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-soft);margin-bottom:.4rem}
+.onpage ul{list-style:none;padding:0;margin:0;columns:2;column-gap:1.2rem}
+.onpage a{display:inline-block;padding:.15rem 0}
+@media(max-width:560px){.onpage ul{columns:1}}
+
+/* ---------- directory ---------- */
+.dir-controls{position:sticky;top:60px;z-index:20;background:var(--sand-50);padding:.8rem 0;border-bottom:1px solid var(--line);margin-bottom:1.2rem}
+.dir-search{width:100%;font:inherit;font-size:1.05rem;padding:.75rem .9rem .75rem 2.4rem;border:1px solid var(--sea-300);border-radius:12px;background:var(--white) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 24 24' fill='none' stroke='%231f5c76' stroke-width='2' stroke-linecap='round'><circle cx='11' cy='11' r='7'/><path d='M21 21l-4.3-4.3'/></svg>") no-repeat .7rem center;min-height:48px}
+.dir-filters{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.chip{
+  font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
+  background:var(--white);border:1px solid var(--sea-300);color:var(--sea-800);
+  padding:.45rem .75rem;border-radius:999px;min-height:40px;
+}
+.chip[aria-pressed="true"]{background:var(--sea-700);color:#fff;border-color:var(--sea-700)}
+.chip:hover{background:var(--sea-50)}
+.chip[aria-pressed="true"]:hover{background:var(--sea-800)}
+.dir-count{font-size:.9rem;color:var(--ink-soft);margin:.2rem 0 1rem}
+.dir-grid{display:grid;gap:1rem}
+@media(min-width:640px){.dir-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.dir-grid{grid-template-columns:1fr 1fr 1fr}}
+.res-card{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.05rem;box-shadow:var(--shadow-sm);display:flex;flex-direction:column}
+.res-card .cat{display:inline-block;font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;color:var(--sea-700);background:var(--sea-50);border:1px solid var(--sea-100);padding:.12rem .5rem;border-radius:999px;margin-bottom:.5rem;align-self:flex-start}
+.res-card h3{margin:.1rem 0 .35rem;font-size:1.05rem}
+.res-card .desc{font-size:.95rem;color:var(--ink-soft);margin:0 0 .7rem}
+.res-card .rmeta{font-size:.85rem;color:var(--ink-soft);margin-top:auto;display:grid;gap:.15rem}
+.res-card .rmeta span b{color:var(--sea-900)}
+.res-card .actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.7rem}
+.res-card .actions a{font-size:.9rem;font-weight:700;text-decoration:none;background:var(--sea-50);border:1px solid var(--sea-100);color:var(--coast-dark);padding:.4rem .7rem;border-radius:8px;min-height:40px;display:inline-flex;align-items:center}
+.res-card .actions a:hover{background:var(--sea-100)}
+.no-results{background:var(--white);border:1px dashed var(--sea-300);border-radius:var(--radius);padding:1.4rem;text-align:center;color:var(--ink-soft)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--sea-700);color:#fff;text-decoration:none;font-weight:700;padding:.7rem 1.1rem;border-radius:12px;min-height:48px;box-shadow:var(--shadow-sm)}
+.btn:hover{background:var(--sea-800);color:#fff}
+.btn.secondary{background:var(--white);color:var(--sea-800);border:1px solid var(--sea-300)}
+.btn.secondary:hover{background:var(--sea-50)}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.2rem 0}
+
+/* tables */
+.table-wrap{overflow-x:auto;margin:1rem 0}
+table{border-collapse:collapse;width:100%;min-width:32rem;font-size:.98rem}
+th,td{text-align:left;padding:.6rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--sea-50);color:var(--sea-900)}
+
+/* footer */
+footer.site{background:var(--sea-900);color:#dfeaef;padding:2.2rem 0 2.6rem;margin-top:2rem}
+footer.site a{color:#bfe0ee}
+footer.site h4{color:#fff;font-size:.82rem;text-transform:uppercase;letter-spacing:.07em;margin:0 0 .6rem}
+footer.site .fgrid{display:grid;gap:1.4rem}
+@media(min-width:720px){footer.site .fgrid{grid-template-columns:2fr 1fr 1fr 1fr}}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin:.3rem 0}
+footer.site a{text-decoration:none}
+footer.site a:hover{text-decoration:underline}
+.disclaimer{border-top:1px solid #2b5163;margin-top:1.6rem;padding-top:1.1rem;font-size:.86rem;color:#a9c6d2}
+.foot-brand{font-weight:800;color:#fff;font-size:1.05rem;margin-bottom:.3rem}
+
+/* utility */
+.center{text-align:center}
+.mt0{margin-top:0}.mb0{margin-bottom:0}
+.pill-row{display:flex;flex-wrap:wrap;gap:.5rem;margin:.6rem 0 0}
+.pill{font-size:.85rem;background:var(--sand-100);border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;color:var(--ink-soft)}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* reduced motion */
+@media(prefers-reduced-motion:reduce){*{transition:none !important;scroll-behavior:auto !important}}
+
+/* ---------- print: clean handouts ---------- */
+@media print{
+  header.site,nav.primary,.nav-toggle,footer.site .fgrid,.dir-controls,.btn-row,.skip,.onpage,.crumbs{display:none !important}
+  body{background:#fff;color:#000;font-size:11.5pt}
+  .hero{background:#fff;border:0;padding:0 0 .4rem}
+  main{padding:.2rem 0}
+  a{color:#000;text-decoration:underline}
+  a[href^="http"]::after{content:" (" attr(href) ")";font-size:9pt;color:#333;word-break:break-all}
+  .card,.res-card,.callout,.onpage{box-shadow:none;border:1px solid #bbb;break-inside:avoid}
+  .reviewed{border:1px solid #999}
+  footer.site{background:#fff;color:#000;border-top:2px solid #000;margin-top:1rem;padding-top:.6rem}
+  footer.site a{color:#000}
+  h2,h3{break-after:avoid}
+  .prog section,ol.steps>li{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="brand" href="#/" aria-label="Medically Complex Kids California — home">
+        <span class="logo" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 44 44" fill="none" role="img" aria-hidden="true">
+            <rect x="1" y="1" width="42" height="42" rx="12" fill="#1f5c76"/>
+            <path d="M8 27c5-1 7-6 12-6s7 5 12 6 4-2 4-2" stroke="#dcebf1" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+            <path d="M22 11.5c-2.6-3-8-1.6-8 2.7 0 3.3 4.6 6.2 8 8.3 3.4-2.1 8-5 8-8.3 0-4.3-5.4-5.7-8-2.7z" fill="#f7e9d2"/>
+          </svg>
+        </span>
+        <span class="name">Medically Complex Kids<br>California<small>Plain-language help for families</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        Menu
+      </button>
+      <nav class="primary" id="primaryNav" aria-label="Main"></nav>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid" id="footerNav"></div>
+    <div class="disclaimer" id="footerDisclaimer"></div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   Medically Complex Kids California
+   Self-contained, vanilla JS, hash router. No build step.
+   Content lives in structured strings (see CONTENT / DIRECTORY)
+   so a Spanish version can be added later without touching logic.
+   ============================================================ */
+"use strict";
+
+const SITE = {
+  name: "Medically Complex Kids California",
+  reviewed: "July 2026",
+  disclaimer: "Educational information only — not medical or legal advice. Programs change; always verify with the agency. Last reviewed July 2026."
+};
+
+/* ---------- tiny HTML helpers ---------- */
+const esc = (s) => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Rich text passthrough for our OWN trusted content strings (allows inline markup we author).
+const rich = (s) => s;
+
+/* Reusable inline "define an acronym" helper for authored copy. */
+function abbr(short, long){ return `<abbr title="${esc(long)}"><span class="def">${esc(short)}</span></abbr>`; }
+
+/* ============================================================
+   NAV / SITE MAP
+   ============================================================ */
+const NAV_GROUPS = [
+  { label: "Start", items: [
+    ["/","Home"],
+    ["/how-california-works","How California works"],
+    ["/when-older","Roadmap by age"],
+  ]},
+  { label: "The five doors", items: [
+    ["/medi-cal","Medi-Cal basics"],
+    ["/ccs","California Children's Services (CCS)"],
+    ["/regional-centers","Regional Centers & Lanterman Act"],
+    ["/ihss","IHSS deep dive"],
+    ["/school","School & therapies"],
+  ]},
+  { label: "Care at home & getting paid", items: [
+    ["/hcba-waiver","HCBA Waiver"],
+    ["/home-nursing","Home nursing"],
+    ["/get-paid","Getting paid to care for your child"],
+    ["/equipment","Equipment, supplies & formula"],
+  ]},
+  { label: "When it's hard", items: [
+    ["/denied","When you're denied"],
+    ["/palliative","Palliative care, hospice & concurrent care"],
+  ]},
+  { label: "Find help", items: [
+    ["/directory","Resource directory"],
+    ["/stories","Stories"],
+    ["/advocacy","Advocacy"],
+    ["/about","About & disclaimer"],
+  ]},
+];
+
+/* Flat lookup of routes -> page id */
+const ROUTES = {};
+NAV_GROUPS.forEach(g => g.items.forEach(([path]) => { ROUTES[path] = pathToId(path); }));
+function pathToId(path){ return path === "/" ? "home" : path.slice(1); }
+
+/* ============================================================
+   CONTENT  (page bodies)
+   Each page: { title, subtitle, body(): htmlString }
+   Program pages use programPage() for the shared skeleton.
+   ============================================================ */
+
+/* Shared skeleton for every program page */
+function programPage(p){
+  const steps = p.apply.map(s => `<li>${rich(s)}</li>`).join("");
+  const tips = p.tips.map(t => `<li>${rich(t)}</li>`).join("");
+  const links = p.links.map(l => `<li><a href="${esc(l.url)}" rel="noopener noreferrer" target="_blank">${esc(l.label)}</a>${l.note?` — <span style="color:var(--ink-soft)">${esc(l.note)}</span>`:""}</li>`).join("");
+  const contents = [
+    ["what","What it is"],["who","Who qualifies"],["get","What you get"],
+    ["apply","How to apply"],["long","How long it takes"],["deny","If you're denied"],
+    ["tips","Tips from the trenches"],["links","Official links"]
+  ];
+  return `
+  <div class="reading prog">
+    <nav class="onpage" aria-label="On this page">
+      <strong>On this page</strong>
+      <ul>${contents.map(([id,l])=>`<li><a href="#sec-${id}">${l}</a></li>`).join("")}</ul>
+    </nav>
+
+    <section id="sec-what"><h2>What it is</h2>${rich(p.what)}</section>
+    <section id="sec-who"><h2>Who qualifies</h2>${rich(p.who)}</section>
+    <section id="sec-get"><h2>What you get</h2>${rich(p.get)}</section>
+    <section id="sec-apply"><h2>How to apply</h2><ol class="steps">${steps}</ol></section>
+    <section id="sec-long"><h2>How long it takes</h2>${rich(p.long)}</section>
+    <section id="sec-deny"><h2>If you're denied</h2>${rich(p.deny)}
+      <p><a href="#/denied">See the full appeals playbook →</a></p></section>
+    <section id="sec-tips"><h2>Tips from the trenches</h2><ul>${tips}</ul></section>
+    <section id="sec-links"><h2>Official links</h2><ul class="links-list">${links}</ul></section>
+    ${p.footNote ? `<div class="callout warn"><span class="lbl">Heads up</span>${rich(p.footNote)}</div>`:""}
+  </div>`;
+}
+
+/* placeholder body used until verified content is finalized */
+function stub(title){
+  return `<div class="reading"><div class="callout key"><span class="lbl">Being written</span><p>The full “${esc(title)}” page is being finalized against official California sources. Check back shortly.</p></div></div>`;
+}
+
+const CONTENT = {}; // pages registered below via registerPages()
+
+/* ============================================================
+   RESOURCE DIRECTORY  (verified entries only)
+   Shape: {name, category, region, url, phone, languages, description}
+   Populated after verification — see DIRECTORY below.
+   ============================================================ */
+const DIRECTORY = []; // filled in during build
+
+const DIR_CATEGORIES = [
+  "Children's hospitals",
+  "Family support organizations",
+  "Rights & legal help",
+  "Family Resource Centers",
+  "Parent training centers",
+  "Respite & camps",
+  "Transportation",
+  "Financial help",
+  "Spanish-language supports",
+  "Grief & bereavement",
+];
+
+/* ============================================================
+   ROUTER + RENDER
+   ============================================================ */
+function buildNav(){
+  const nav = document.getElementById("primaryNav");
+  let html = "<ul>";
+  NAV_GROUPS.forEach(g => {
+    html += `<li class="group-label" role="presentation">${esc(g.label)}</li>`;
+    g.items.forEach(([path,label]) => {
+      html += `<li class="top"><a href="#${path}" data-path="${esc(path)}">${esc(label)}</a></li>`;
+    });
+  });
+  html += "</ul>";
+  nav.innerHTML = html;
+
+  // footer sitemap
+  const fnav = document.getElementById("footerNav");
+  fnav.innerHTML = `
+    <div>
+      <div class="foot-brand">${esc(SITE.name)}</div>
+      <p style="color:#a9c6d2;max-width:34ch;margin:.2rem 0 0">Independent, plain-language help for California families raising a child with medical complexity. Not affiliated with any government agency or with organizations in other states.</p>
+    </div>
+    ${NAV_GROUPS.slice(0,3).map(g=>`
+      <div><h4>${esc(g.label)}</h4><ul>${g.items.map(([p,l])=>`<li><a href="#${esc(p)}">${esc(l)}</a></li>`).join("")}</ul></div>
+    `).join("")}
+  `;
+  document.getElementById("footerDisclaimer").innerHTML =
+    `<p>${esc(SITE.disclaimer)}</p><p style="margin-top:.4rem">This site does not use cookies, analytics, or trackers. It collects nothing about you.</p>`;
+}
+
+function setActive(path){
+  document.querySelectorAll('#primaryNav a').forEach(a=>{
+    if(a.getAttribute('data-path')===path) a.setAttribute('aria-current','page');
+    else a.removeAttribute('aria-current');
+  });
+}
+
+function currentPath(){
+  let h = location.hash.replace(/^#/,'');
+  if(!h || h==="/") return "/";
+  // strip trailing slash
+  if(h.length>1 && h.endsWith("/")) h=h.slice(0,-1);
+  return h;
+}
+
+function render(){
+  const path = currentPath();
+  const id = ROUTES[path] || (CONTENT[pathToId(path)] ? pathToId(path) : null);
+  const main = document.getElementById("main");
+  const page = id ? CONTENT[id] : null;
+
+  let inner;
+  if(!page){
+    inner = notFound();
+    document.title = "Page not found — " + SITE.name;
+  } else {
+    const crumb = path === "/" ? "" :
+      `<p class="crumbs"><a href="#/">Home</a> › ${esc(page.title)}</p>`;
+    const reviewedRow = page.program || page.dated
+      ? `<div class="meta"><span class="reviewed">Last reviewed: ${esc(SITE.reviewed)}</span>
+         <p style="margin:.7rem 0 0">Educational information only — not medical or legal advice. Programs change; always verify with the agency.</p></div>`
+      : "";
+    inner = `
+      <div class="wrap">
+        ${path==="/"?"":`<div class="reading">${crumb}<h1>${esc(page.title)}</h1>${page.subtitle?`<p class="page-intro">${rich(page.subtitle)}</p>`:""}</div>`}
+        ${page.body()}
+        ${reviewedRow ? `<div class="reading">${reviewedRow}</div>`:""}
+      </div>`;
+    document.title = (path==="/" ? SITE.name + " — A plain-language guide for families" : page.title + " — " + SITE.name);
+  }
+
+  main.innerHTML = inner;
+  setActive(path);
+  closeNav();
+  // move focus to main for screen-reader + keyboard users, then scroll to top
+  window.scrollTo(0,0);
+  main.focus({preventScroll:true});
+
+  // hook up directory if present
+  if(id==="directory") initDirectory();
+}
+
+function notFound(){
+  return `<div class="wrap"><div class="reading">
+    <h1>We couldn't find that page</h1>
+    <p class="page-intro">The link may be out of date. Try starting from the home page or the resource directory.</p>
+    <div class="btn-row"><a class="btn" href="#/">Go home</a><a class="btn secondary" href="#/directory">Resource directory</a></div>
+  </div></div>`;
+}
+
+/* nav open/close */
+function toggleNav(){
+  const nav=document.getElementById("primaryNav");
+  const btn=document.getElementById("navToggle");
+  const open=nav.classList.toggle("open");
+  btn.setAttribute("aria-expanded", open?"true":"false");
+}
+function closeNav(){
+  const nav=document.getElementById("primaryNav");
+  const btn=document.getElementById("navToggle");
+  if(window.matchMedia("(max-width:959px)").matches){
+    nav.classList.remove("open");
+    btn.setAttribute("aria-expanded","false");
+  }
+}
+
+/* ============================================================
+   DIRECTORY behavior
+   ============================================================ */
+let dirState = { q:"", cat:"All" };
+function initDirectory(){
+  dirState = { q:"", cat:"All" };
+  const search=document.getElementById("dirSearch");
+  if(search){
+    search.addEventListener("input", e=>{ dirState.q=e.target.value.trim().toLowerCase(); renderDirResults(); });
+  }
+  document.querySelectorAll(".chip").forEach(ch=>{
+    ch.addEventListener("click", ()=>{
+      dirState.cat = ch.getAttribute("data-cat");
+      document.querySelectorAll(".chip").forEach(c=>c.setAttribute("aria-pressed", c===ch?"true":"false"));
+      renderDirResults();
+    });
+  });
+  renderDirResults();
+}
+function renderDirResults(){
+  const grid=document.getElementById("dirGrid");
+  const count=document.getElementById("dirCount");
+  if(!grid) return;
+  const q=dirState.q, cat=dirState.cat;
+  const items = DIRECTORY.filter(r=>{
+    const catOk = cat==="All" || r.category===cat;
+    if(!catOk) return false;
+    if(!q) return true;
+    const hay=(r.name+" "+r.description+" "+r.category+" "+r.region+" "+(r.languages||"")).toLowerCase();
+    return hay.includes(q);
+  });
+  count.textContent = `${items.length} ${items.length===1?"resource":"resources"}${cat!=="All"?" in "+cat:""}${q?` matching “${q}”`:""}`;
+  if(items.length===0){
+    grid.innerHTML=`<div class="no-results" style="grid-column:1/-1"><p><strong>No matches.</strong> Try a different word, or reset the filter to “All”.</p></div>`;
+    return;
+  }
+  grid.innerHTML = items.map(r=>{
+    const phone = r.phone ? `<span><b>Phone:</b> <a href="tel:${esc(r.phone.replace(/[^0-9+]/g,''))}">${esc(r.phone)}</a></span>`:"";
+    const lang = r.languages ? `<span><b>Languages:</b> ${esc(r.languages)}</span>`:"";
+    const region = r.region ? `<span><b>Serves:</b> ${esc(r.region)}</span>`:"";
+    const web = r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">Visit website ↗</a>`:"";
+    const call = r.phone ? `<a href="tel:${esc(r.phone.replace(/[^0-9+]/g,''))}">Call</a>`:"";
+    return `<article class="res-card">
+      <span class="cat">${esc(r.category)}</span>
+      <h3>${esc(r.name)}</h3>
+      <p class="desc">${esc(r.description)}</p>
+      <div class="rmeta">${region}${lang}${phone}</div>
+      <div class="actions">${web}${call}</div>
+    </article>`;
+  }).join("");
+}
+
+/* ============================================================
+   BOOT
+   ============================================================ */
+window.addEventListener("hashchange", render);
+document.addEventListener("DOMContentLoaded", ()=>{
+  document.getElementById("navToggle").addEventListener("click", toggleNav);
+  buildNav();
+  registerPages();      // defined in the content script block below
+  buildDirectory();     // defined in the directory script block below
+  render();
+});
+</script>
+
+<!-- ============================================================
+     PAGE CONTENT  (kept in its own script block for readability)
+     ============================================================ -->
+<script>
+function registerPages(){
+  /* pages are added to CONTENT here; see content-pages.js block */
+  Object.assign(CONTENT, PAGES);
+}
+const PAGES = {}; /* populated below */
+</script>
+
+<script id="content-pages">
+/* ---- small presentational helpers for content ---- */
+function icon(name){
+  const p={
+    spark:'<path d="M12 3v3M12 18v3M3 12h3M18 12h3M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2"/>',
+    home:'<path d="M4 11l8-6 8 6M6 10v9h12v-9"/>',
+    heart:'<path d="M12 20s-7-4.4-7-9a3.6 3.6 0 0 1 7-1.8A3.6 3.6 0 0 1 19 11c0 4.6-7 9-7 9z"/>',
+    cake:'<path d="M4 20h16M5 20v-7h14v7M8 13V9M12 13V9M16 13V9M12 5v1"/>',
+    shield:'<path d="M12 3l7 3v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z"/>'
+  };
+  return `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p[name]||''}</svg>`;
+}
+const startPaths = [
+  {icon:"spark",eyebrow:"Just diagnosed",title:"We just got the news",text:"You're overwhelmed and don't know what any of these programs are. Start with the big picture.",cta:"See how California works",href:"/how-california-works"},
+  {icon:"home",eyebrow:"Nursing at home",title:"We need nursing at home",text:"Your child needs skilled care through the day or night. Learn how home nursing hours get approved.",cta:"Home nursing",href:"/home-nursing"},
+  {icon:"heart",eyebrow:"Getting paid",title:"I want to be paid to care for my child",text:"You're already doing the work. Here are the real ways California pays parents to do it.",cta:"Getting paid to care",href:"/get-paid"},
+  {icon:"cake",eyebrow:"Turning 18 or 21",title:"My child is turning 18 or 21",text:"Big changes hit at these ages. Plan ahead so benefits and care don't fall off a cliff.",cta:"Roadmap by age",href:"/when-older"},
+  {icon:"shield",eyebrow:"We got denied",title:"We got denied",text:"A 'no' is often just the first round. Learn how to appeal — and how to keep services during the appeal.",cta:"The appeals playbook",href:"/denied"},
+];
+
+Object.assign(PAGES, {
+
+/* ============================ HOME ============================ */
+home: {
+  title:"Home",
+  body:()=>`
+  <div class="hero">
+    <div class="wrap"><div class="reading">
+      <h1>You shouldn't need a law degree to get your child care.</h1>
+      <p class="lede">A plain-language guide for California families raising a child with complex medical needs. It explains how the programs really work — Medi-Cal, waivers, home nursing, and getting paid to care for your own child — and points you to help you can trust.</p>
+      <div class="btn-row">
+        <a class="btn" href="#/how-california-works">Start: how California works</a>
+        <a class="btn secondary" href="#/directory">Find local resources</a>
+      </div>
+    </div></div>
+  </div>
+  <div class="wrap">
+    <div class="reading"><h2 style="margin-top:1.6rem">Start where you are</h2><p>Pick the line that sounds most like today.</p></div>
+    <div class="grid cols-2" style="margin-top:.6rem">
+      ${startPaths.map(p=>`<a class="path-card" href="#${p.href}"><span class="eyebrow">${icon(p.icon)} ${esc(p.eyebrow)}</span><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p><span class="go">${esc(p.cta)}</span></a>`).join("")}
+    </div>
+    <div class="reading">
+      <div class="callout key" style="margin-top:1.8rem"><span class="lbl">One thing to know before you start</span><p>Your child can — and usually should — be signed up for several programs at once. They overlap on purpose. One "no" does not mean the answer everywhere is no. Denials are common, and many are overturned on appeal.</p></div>
+      <h2>Two things worth bookmarking</h2>
+    </div>
+    <div class="grid cols-2">
+      <a class="path-card" href="#/directory"><span class="eyebrow">Directory</span><h3>Resource directory</h3><p>A searchable list of real California and national organizations — hospitals, legal help, parent centers, respite, grief support, and more.</p><span class="go">Open the directory</span></a>
+      <a class="path-card" href="#/when-older"><span class="eyebrow">Roadmap</span><h3>What happens as they grow</h3><p>An age-by-age map through the big transitions at 3, 14, 18, and 21 — so nothing important sneaks up on you.</p><span class="go">See the roadmap</span></a>
+    </div>
+    <div class="reading"><div class="meta"><span class="reviewed">Last reviewed: ${esc(SITE.reviewed)}</span><p style="margin:.7rem 0 0">Educational information only — not medical or legal advice. Programs change; always verify with the agency.</p></div></div>
+  </div>`
+},
+
+/* ==================== HOW CALIFORNIA WORKS ==================== */
+"how-california-works": {
+  title:"How California works",
+  dated:true,
+  subtitle:"California doesn't have one program for kids with complex needs. It has several, run by different agencies, that overlap on purpose. Here's the map.",
+  body:()=>`<div class="reading">
+    <p>Think of it as <strong>five doors</strong>. Most families with a medically complex child walk through several of them. Each one is run by a different part of the government, so you often apply to each separately. That feels like a lot — because it is. But being in more than one is normal, and it's how families stitch together the care a child actually needs.</p>
+
+    <div class="callout key"><span class="lbl">The big idea</span><p>These programs are not either/or. A child can be on Medi-Cal <em>and</em> CCS <em>and</em> a regional center <em>and</em> IHSS <em>and</em> have an IEP at school — all at the same time. Each covers different things.</p></div>
+
+    <h2>Door 1 — Medi-Cal</h2>
+    <p>${abbr('Medi-Cal','California\'s Medicaid program')} is California's version of Medicaid — public health coverage. For kids it's powerful, because a rule called ${abbr('EPSDT','Early and Periodic Screening, Diagnostic and Treatment')} — Early and Periodic Screening, Diagnostic and Treatment — requires Medi-Cal to cover <em>any</em> medically necessary service for a child under 21. This is the foundation most other help is built on.</p>
+    <p><a href="#/medi-cal">Medi-Cal basics →</a></p>
+
+    <h2>Door 2 — California Children's Services (CCS)</h2>
+    <p>${abbr('CCS','California Children\'s Services')} — California Children's Services — is for children under 21 with certain serious medical conditions (like cerebral palsy, cystic fibrosis, heart disease, or cancer). It arranges specialty care and therapy, and pays for care tied to that condition.</p>
+    <p><a href="#/ccs">California Children's Services →</a></p>
+
+    <h2>Door 3 — Regional Centers (the Lanterman Act)</h2>
+    <p>California's 21 regional centers serve people with developmental disabilities — starting at birth through Early Start, and continuing for life if your child qualifies. In California these services are an <strong>entitlement</strong>: eligible children can't be put on a waiting list. That's rare and worth knowing.</p>
+    <p><a href="#/regional-centers">Regional Centers & the Lanterman Act →</a></p>
+
+    <h2>Door 4 — IHSS (In-Home Supportive Services)</h2>
+    <p>${abbr('IHSS','In-Home Supportive Services')} — In-Home Supportive Services — pays someone (often a parent) to help your child at home with personal care, and to keep a close eye on a child who could hurt themselves. It's run by your county.</p>
+    <p><a href="#/ihss">IHSS deep dive →</a></p>
+
+    <h2>Door 5 — The school system</h2>
+    <p>Public schools must provide a free, appropriate education — including therapies and health supports written into a legal plan called an ${abbr('IEP','Individualized Education Program')} (Individualized Education Program). School help runs on its own track, separate from health coverage.</p>
+    <p><a href="#/school">School & therapies →</a></p>
+
+    <h2>Where the waiver fits in</h2>
+    <p>Beyond the five doors, there's a special path called the ${abbr('HCBA','Home and Community-Based Alternatives')} Waiver — Home and Community-Based Alternatives. It matters for two big reasons: it can get your child onto Medi-Cal <em>even if your family income is too high</em>, and it can add home nursing and extra caregiver hours. Many complex-care families end up here.</p>
+    <p><a href="#/hcba-waiver">The HCBA Waiver →</a></p>
+
+    <div class="callout tip"><span class="lbl">If you moved here from another state</span><p>California does <strong>not</strong> have a "Katie Beckett" or "TEFRA" program. Other states use that to get a disabled child onto Medicaid regardless of parent income. In California, that same result happens through the <a href="#/hcba-waiver">HCBA Waiver</a> or a regional center waiver instead. Same goal, different door. <span style="color:var(--ink-soft)">(Source: Disability Rights California.)</span></p></div>
+
+    <h2>A sane order to start in</h2>
+    <ol class="steps">
+      <li><strong>Apply for Medi-Cal.</strong> It's the base layer. If your income is too high, ask specifically about the <a href="#/hcba-waiver">HCBA Waiver</a> path.</li>
+      <li><strong>Ask your child's doctor to refer to CCS</strong> if your child has a qualifying condition.</li>
+      <li><strong>Call your regional center</strong> for Early Start (under 3) or an eligibility assessment (3+).</li>
+      <li><strong>Apply for IHSS</strong> through your county once your child is on Medi-Cal.</li>
+      <li><strong>Ask the school district in writing</strong> for an evaluation if your child is 3 or older.</li>
+    </ol>
+    <p>You don't have to do all five in one week. But knowing the doors exist means you stop leaving help on the table.</p>
+  </div>`
+},
+
+/* ======================= MEDI-CAL BASICS ======================= */
+"medi-cal": {
+  title:"Medi-Cal basics",
+  program:true,
+  subtitle:"Medi-Cal is the foundation. For a child under 21, it's far more generous than most people expect.",
+  body:()=>programPage({
+    what:`<p>${abbr('Medi-Cal','California\'s Medicaid program')} — California's Medicaid program — is free or low-cost health coverage. For children it covers doctor visits, hospital care, prescriptions, therapies, equipment, home care, and more. The reason it matters so much for complex kids is a federal rule called ${abbr('EPSDT','Early and Periodic Screening, Diagnostic and Treatment')} — Early and Periodic Screening, Diagnostic and Treatment.</p>
+    <div class="callout key"><span class="lbl">The EPSDT rule, in one sentence</span><p>For anyone under 21 on full-scope Medi-Cal, the program must cover <strong>any medically necessary service</strong> to fix or improve a health condition — even services it doesn't cover for adults, and even services not spelled out on a list. The service doesn't have to cure anything; keeping your child stable or preventing them from getting worse counts.</p></div>`,
+    who:`<p>Children qualify mainly through income, and the limits are higher than for adults.</p>
+    <ul>
+      <li><strong>By income:</strong> Kids qualify at higher income levels than adults. The exact dollar cutoffs change every year, so check the current chart rather than trusting a number you heard.</li>
+      <li><strong>Regardless of immigration status:</strong> California offers full-scope Medi-Cal to all income-eligible children, no matter their or their parents' immigration status.</li>
+      <li><strong>Too high income?</strong> A child can still get Medi-Cal through the <a href="#/hcba-waiver">HCBA Waiver</a> or a regional center waiver, which look only at the <em>child's</em> income — not yours. This is the California answer to "we make too much."</li>
+      <li><strong>Through SSI:</strong> A child who gets Supplemental Security Income is automatically eligible for Medi-Cal.</li>
+    </ul>`,
+    get:`<p>With full-scope Medi-Cal and EPSDT, a child can receive:</p>
+    <ul>
+      <li>Doctors, specialists, hospitals, surgery, and prescriptions</li>
+      <li>Physical, occupational, speech, and behavioral therapies</li>
+      <li>Durable medical equipment, supplies, and enteral (tube) formula (<a href="#/equipment">more on equipment →</a>)</li>
+      <li>Private duty / shift nursing at home when medically necessary (<a href="#/home-nursing">more on nursing →</a>)</li>
+      <li>Care coordination, transportation to appointments, and more</li>
+    </ul>
+    <h3>Managed care vs. fee-for-service</h3>
+    <p>Medi-Cal comes in two forms. In <strong>managed care</strong>, your child joins a health plan that runs a network of providers and coordinates care — this is how most people (about 9 in 10) get Medi-Cal today. In <strong>fee-for-service</strong>, Medi-Cal pays each provider directly, with no plan in the middle. Complex kids sometimes have both, or move between them. Your plan is who you call to authorize services and to appeal denials.</p>`,
+    apply:[
+      `<strong>Apply online, by phone, or in person.</strong> Apply through BenefitsCal (<a href="https://benefitscal.com" target="_blank" rel="noopener noreferrer">benefitscal.com</a>) or your county human services office. You can also apply through Covered California.`,
+      `<strong>List your child's conditions and costs.</strong> Medical costs can matter for eligibility, so don't leave them out.`,
+      `<strong>If your income is too high, say the words "institutional deeming" and "HCBA Waiver."</strong> Ask how your child can get Medi-Cal based on their own income. (<a href="#/hcba-waiver">HCBA Waiver →</a>)`,
+      `<strong>Once approved, pick a managed care plan</strong> if your county uses them — and immediately ask about continuity of care (below) so your child keeps their doctors.`,
+      `<strong>Keep the coverage active.</strong> Respond to every renewal notice; missed paperwork is a top reason kids lose coverage.`
+    ],
+    long:`<p>Regular Medi-Cal decisions generally come within about 45 days (longer if a disability determination is needed). Coverage can be backdated up to three months before you applied if your child was eligible then — so keep old bills.</p>`,
+    deny:`<p>You have the right to appeal a denial or a cut to services through a <strong>Medi-Cal state fair hearing</strong>. If you appeal <em>before</em> the change takes effect, services usually continue during the appeal ("aid paid pending"). Don't wait — the deadline is real.</p>`,
+    tips:[
+      `<strong>Continuity of care is a right.</strong> If your child is forced into a new managed care plan, you can ask to keep an existing provider for up to 12 months, as long as your child saw that provider in the past year and the provider agrees to the plan's terms. Request it in writing, right away.`,
+      `The magic phrase in an EPSDT fight is "medically necessary to correct or ameliorate." A service that keeps your child stable qualifies — it doesn't have to make them better.`,
+      `Get a letter of medical necessity from your child's doctor for anything unusual. It's the single most useful document you can have on file.`,
+      `Keep a binder (or a phone folder) of approval letters, denial letters, and notices with dates. You'll reach for them constantly.`
+    ],
+    links:[
+      {url:"https://www.dhcs.ca.gov/services/medi-cal-resources/medi-cal-for-kids-teens/",label:"DHCS — Medi-Cal for Kids & Teens"},
+      {url:"https://www.dhcs.ca.gov/services/early-and-periodic-screening-diagnostic-and-treatment/",label:"DHCS — EPSDT (Medi-Cal for Kids & Teens benefit)"},
+      {url:"https://www.dhcs.ca.gov/services/continuity-of-care-and-managed-care-frequently-asked-questions/",label:"DHCS — Continuity of Care FAQ"},
+      {url:"https://www.disabilityrightsca.org/publications/how-to-get-continuity-of-care-in-medi-cal-managed-care",label:"Disability Rights California — How to get continuity of care"},
+      {url:"https://benefitscal.com",label:"BenefitsCal — apply for Medi-Cal"}
+    ]
+  })
+},
+
+/* ========================= HCBA WAIVER ========================= */
+"hcba-waiver": {
+  title:"The HCBA Waiver",
+  program:true,
+  subtitle:"California's home-based waiver for children who'd otherwise need a hospital or nursing facility. It's how many complex kids get Medi-Cal despite family income — and how they get extra care at home.",
+  body:()=>programPage({
+    what:`<p>The ${abbr('HCBA','Home and Community-Based Alternatives')} Waiver — Home and Community-Based Alternatives Waiver — lets a person who would otherwise need care in a hospital or nursing facility get that level of care <em>at home</em> instead. It's run by California's ${abbr('DHCS','Department of Health Care Services')} (Department of Health Care Services) and was formerly called the Nursing Facility / Acute Hospital (NF/AH) waiver. It's California's closest thing to the "medically fragile children's waiver" families ask about when they move here.</p>`,
+    who:`<p>Your child may qualify if they meet a nursing-facility or hospital "level of care" and can be safely served at home within the waiver's cost limits. Two things make it special:</p>
+    <div class="callout win"><span class="lbl">Institutional deeming — the income game-changer</span><p>On the HCBA Waiver, Medi-Cal looks only at <strong>your child's</strong> income and assets — as if they lived in an institution — and ignores yours. That's how a medically complex child in a higher-income family gets full-scope Medi-Cal. This is the California substitute for the "Katie Beckett/TEFRA" option other states have. <span style="color:var(--ink-soft)">(Source: Disability Rights California.)</span></p></div>
+    <p>Because it opens the Medi-Cal door, the HCBA Waiver is often the single most important application a higher-income complex-care family makes.</p>`,
+    get:`<p>Waiver services can include:</p>
+    <ul>
+      <li><strong>Care management</strong> from a team (a nurse plus a case manager) who help coordinate everything</li>
+      <li><strong>Private duty nursing</strong> — skilled shift nursing at home (<a href="#/home-nursing">home nursing →</a>)</li>
+      <li><strong>${abbr('WPCS','Waiver Personal Care Services')} — Waiver Personal Care Services</strong> — personal-care hours <em>on top of</em> what IHSS gives (see below)</li>
+      <li>Habilitation, family/caregiver training, respite (in-home and out-of-home)</li>
+      <li>Home adaptations for accessibility, medical equipment operating costs, and a personal emergency response system</li>
+      <li>Community transition help to move a child home from a facility</li>
+    </ul>
+    <div class="callout key"><span class="lbl">How WPCS works with IHSS</span><p>WPCS adds personal-care hours beyond the IHSS cap. To get WPCS, your child generally must be on the HCBA Waiver <em>and</em> already receiving <a href="#/ihss">IHSS</a>. The waiver's care team authorizes the extra hours. Think of IHSS as the first bucket and WPCS as the second.</p></div>`,
+    apply:[
+      `<strong>Find the waiver agency for your area.</strong> DHCS contracts with regional HCBA waiver agencies, each covering certain counties/ZIP codes. Use the DHCS enrollment page to find yours.`,
+      `<strong>Contact that agency and ask to apply.</strong> They send the application and walk you through it.`,
+      `<strong>Get on the waiting list even if it's full</strong> (see below). Applying is how you claim your place in line.`,
+      `<strong>Prepare for the level-of-care assessment.</strong> Gather your child's diagnoses, medication list, nursing/therapy needs, hospital history, and a day-in-the-life description of the hands-on care you provide.`,
+      `<strong>Ask specifically about WPCS and private duty nursing</strong> once enrolled, and about whether a parent can be a paid WPCS provider (below).`
+    ],
+    long:`<p>Timing depends heavily on the waitlist. <strong>The HCBA Waiver hit its cap and started a waiting list on July 12, 2023.</strong> New applicants are told to apply anyway to hold a spot. There's no honest single number for the wait — it varies — so ask your waiver agency for the current status and check the DHCS enrollment dashboard.</p>`,
+    deny:`<p>If you're denied waiver enrollment or a specific service, you can appeal through a <strong>Medi-Cal state fair hearing</strong>, with "aid paid pending" if you file before services stop. A denial for "cost effectiveness" or "level of care" can often be challenged with stronger medical documentation.</p>`,
+    tips:[
+      `<strong>Parent-as-paid-provider (WPCS):</strong> As of a March 2024 DHCS policy (PL 24-003), a parent of a minor on the HCBA Waiver <em>can</em> be a paid WPCS provider under "extraordinary care" circumstances. These rules changed recently and the fine print matters — confirm the current requirements with your waiver agency.`,
+      `Apply for <a href="#/ihss">IHSS</a> in parallel. WPCS builds on IHSS, so you want IHSS in place.`,
+      `The waiver and CCS and regional center can all run at once. Being on one doesn't block the others.`,
+      `Save every level-of-care packet. You'll re-certify periodically, and last year's paperwork makes this year's easier.`
+    ],
+    links:[
+      {url:"https://www.dhcs.ca.gov/services/ltc/Pages/Home-and-Community-Based-(HCB)-Alternatives-Waiver.aspx",label:"DHCS — HCBA Waiver"},
+      {url:"https://www.dhcs.ca.gov/services/ltc/Pages/HCBA-Waiver-Current-Enrollment-Dashboard.aspx",label:"DHCS — HCBA enrollment, waiver agencies & waitlist status"},
+      {url:"https://www.dhcs.ca.gov/services/long-term-care-alternatives-home-and-community-based-service-options/waiver-personal-care-services/",label:"DHCS — Waiver Personal Care Services (WPCS)"},
+      {url:"https://www.dhcs.ca.gov/services/ltc/Pages/HCBA-Policies.aspx",label:"DHCS — HCBA policy letters (incl. parent/spouse WPCS)"},
+      {url:"https://www.disabilityrightsca.org/publications/the-home-and-community-based-alternatives-hcb-alternatives-waiver",label:"Disability Rights California — plain-language HCBA guide"}
+    ],
+    footNote:`<p>Parent-provider and WPCS rules have changed more than once in recent years. Treat the specifics here as a starting point and confirm the current rules with your waiver agency before you count on them.</p>`
+  })
+},
+
+/* ========================= HOME NURSING ========================= */
+"home-nursing": {
+  title:"Home nursing",
+  program:true,
+  subtitle:"Skilled nursing at home — for tracheostomies, ventilators, feeding pumps, seizures, and more. Here's how the hours get approved, and what to do when they're cut.",
+  body:()=>programPage({
+    what:`<p>Home nursing (also called <strong>private duty nursing</strong> or <strong>shift nursing</strong>) is a licensed nurse caring for your child at home for blocks of hours — sometimes overnight, sometimes around the clock. It's for children whose medical needs are too complex or risky for a caregiver alone to manage safely.</p>`,
+    who:`<p>Home nursing is covered when it's <em>medically necessary</em> — usually for children who depend on technology or need frequent skilled intervention: a tracheostomy, a ventilator or BiPAP, oxygen, deep suctioning, tube feeds with a pump, complex medications, unstable seizures, or similar.</p>
+    <p>There are two main funding paths, and kids often use both:</p>
+    <ul>
+      <li><strong>Medi-Cal + EPSDT.</strong> Because <a href="#/medi-cal">EPSDT</a> covers any medically necessary service under 21, medically necessary private duty nursing is a covered Medi-Cal benefit.</li>
+      <li><strong>The <a href="#/hcba-waiver">HCBA Waiver</a>.</strong> The waiver also provides private duty nursing and adds care management to help coordinate it.</li>
+    </ul>`,
+    get:`<p>You get a number of authorized nursing hours per week, based on your child's assessed needs. Those hours can be filled by nurses from a home health agency (and, in some cases, an independent nurse). Families rarely get every hour they'd want, but skilled hours for genuinely skilled needs are a real, appealable benefit.</p>`,
+    apply:[
+      `<strong>Get a physician order.</strong> Nursing starts with your child's doctor ordering private duty nursing and documenting why it's medically necessary — the technology, the risks, the frequency of skilled tasks.`,
+      `<strong>Route the request to the right payer.</strong> For managed-care Medi-Cal, the request goes to your health plan. On the HCBA Waiver, your care management team helps arrange it.`,
+      `<strong>Ask for an hours assessment.</strong> Hours are tied to documented need across the day and night — a child who needs overnight vent monitoring needs overnight hours.`,
+      `<strong>Line up a home health agency</strong> that staffs pediatric shift nursing in your area.`,
+      `<strong>Keep a symptom-and-intervention log.</strong> Written proof of how often skilled care is actually needed is your strongest tool at authorization and appeal.`
+    ],
+    long:`<p>Getting an initial authorization can take a few weeks. The harder problem is often not the paperwork but <strong>the nursing shortage</strong> — many families are approved for hours that no agency can fully staff. Approved but unfilled hours are common; they're not your fault, and they matter when you argue for other supports.</p>`,
+    deny:`<p>Hours can be denied or cut. You can appeal through a <strong>Medi-Cal state fair hearing</strong> (or your plan's grievance/appeal process first), and if you file before the reduction takes effect, the current hours usually continue during the appeal ("aid paid pending"). Cuts framed as "your child is stable now" can often be pushed back with a log showing ongoing skilled needs.</p>`,
+    tips:[
+      `<strong>Unfilled hours are leverage.</strong> If your approved nursing hours can't be staffed, document it. It supports requests for more <a href="#/ihss">IHSS</a>/WPCS hours and respite so you're not doing nursing-level care alone and unpaid.`,
+      `Ask whether your county or plan will train and pay a family member for some tasks when nurses aren't available.`,
+      `A reduction notice is a deadline, not a verdict. Appeal on time and keep the hours flowing while you fight.`,
+      `Keep the physician order current. An expired order is the easiest reason for a plan to stop paying.`
+    ],
+    links:[
+      {url:"https://www.dhcs.ca.gov/services/early-and-periodic-screening-diagnostic-and-treatment/",label:"DHCS — EPSDT / Medi-Cal for Kids & Teens (covers medically necessary nursing)"},
+      {url:"https://www.dhcs.ca.gov/services/ltc/Pages/Home-and-Community-Based-(HCB)-Alternatives-Waiver.aspx",label:"DHCS — HCBA Waiver (private duty nursing)"},
+      {url:"https://www.disabilityrightsca.org",label:"Disability Rights California — appeals help"}
+    ]
+  })
+},
+
+/* ==================== GETTING PAID TO CARE ==================== */
+"get-paid": {
+  title:"Getting paid to care for your child",
+  program:true,
+  subtitle:"You're already doing the work. In California, there are real, legal ways to be paid for some of it. Here are the routes — and the myths worth clearing up.",
+  body:()=>programPage({
+    what:`<p>Caring for a medically complex child is a full-time job, often on top of another one. California has a few programs that pay a caregiver — sometimes a parent — for that hands-on work. The three main routes are <a href="#/ihss">IHSS</a>, ${abbr('WPCS','Waiver Personal Care Services')} (Waiver Personal Care Services) through the <a href="#/hcba-waiver">HCBA Waiver</a>, and certain regional center options.</p>`,
+    who:`<p>Whether you can be paid, and for how much, depends on your child's assessed needs and the program. In general:</p>
+    <ul>
+      <li><strong>IHSS</strong> pays a provider — who can be a parent — for personal care and related help, and for "protective supervision" if your child needs constant watching for safety.</li>
+      <li><strong>WPCS</strong> pays for personal-care hours beyond IHSS, for kids on the HCBA Waiver.</li>
+      <li><strong>Regional center</strong> can, in some situations, fund respite and — through the <a href="#/regional-centers">Self-Determination Program</a> — give families more control over who provides paid support.</li>
+    </ul>`,
+    get:`<p>Together these can add up to a meaningful number of paid hours for the care you're already giving. IHSS has monthly hour maximums (up to 283 hours for the most severely impaired recipients); WPCS can add more on top for waiver kids.</p>`,
+    apply:[
+      `<strong>Start with Medi-Cal.</strong> IHSS and WPCS both require Medi-Cal. Get that in place first (<a href="#/medi-cal">Medi-Cal basics →</a>).`,
+      `<strong>Apply for IHSS through your county.</strong> Ask specifically about being your child's paid provider and about protective supervision. (<a href="#/ihss">IHSS deep dive →</a>)`,
+      `<strong>Pursue the HCBA Waiver</strong> so you can add WPCS hours on top of IHSS. (<a href="#/hcba-waiver">HCBA Waiver →</a>)`,
+      `<strong>Ask your regional center</strong> about respite and the Self-Determination Program if your child is a regional center client.`,
+      `<strong>Complete provider enrollment</strong> — background check, orientation, and paperwork — before you can be paid.`
+    ],
+    long:`<p>IHSS approval typically takes weeks after the in-home assessment. WPCS depends on getting onto the HCBA Waiver, which has a waitlist. So the paycheck rarely comes fast — but the hours can be backdated in some cases, so apply as early as you can.</p>`,
+    deny:`<p>If you're denied provider status or hours are cut, you can appeal (IHSS through a state hearing; waiver services through a Medi-Cal fair hearing). File before the effective date to keep services during the appeal.</p>`,
+    tips:[
+      `<strong>Myth: "Parents can't get paid in California."</strong> Not true. Parents can be paid IHSS providers for their minor child, and — since 2024 — the old special hurdles for parents of minors have been removed.`,
+      `<strong>Myth: "It's IHSS or WPCS, pick one."</strong> No — WPCS is designed to stack <em>on top of</em> IHSS for waiver kids.`,
+      `<strong>Myth: "Getting paid means giving up other services."</strong> Being paid to provide care doesn't cancel your child's nursing, therapies, or CCS care.`,
+      `Rules for paid parent providers have changed repeatedly. Whatever you read — including here — confirm the current rule with your county (IHSS) or waiver agency (WPCS) before you rely on it.`
+    ],
+    links:[
+      {url:"https://www.cdss.ca.gov/in-home-supportive-services",label:"CDSS — In-Home Supportive Services (IHSS)"},
+      {url:"https://www.dhcs.ca.gov/services/long-term-care-alternatives-home-and-community-based-service-options/waiver-personal-care-services/",label:"DHCS — Waiver Personal Care Services (WPCS)"},
+      {url:"https://www.disabilityrightsca.org/publications/ihss-parent-provider-eligibility-update",label:"Disability Rights California — IHSS parent provider update"},
+      {url:"https://www.dds.ca.gov/initiatives/sdp/",label:"DDS — Self-Determination Program"}
+    ],
+    footNote:`<p>Paid-parent rules for IHSS and WPCS have changed in recent years and can change again. Where this page and your county disagree, your county is right — ask them.</p>`
+  })
+},
+
+/* ========================= IHSS DEEP DIVE ========================= */
+"ihss": {
+  title:"IHSS deep dive",
+  program:true,
+  subtitle:"In-Home Supportive Services pays a caregiver to help your child at home. For many complex-care families, it's the most reliable paid support — including for parents.",
+  body:()=>programPage({
+    what:`<p>${abbr('IHSS','In-Home Supportive Services')} — In-Home Supportive Services — is a county-run program that pays a provider to help an eligible child (or adult) with daily needs at home, so they don't have to be cared for in an institution. It's run through your county with state (${abbr('CDSS','California Department of Social Services')} — California Department of Social Services) rules.</p>`,
+    who:`<p>Your child may qualify if they're on Medi-Cal, live at home, and — because of a disability — need help with things like bathing, dressing, feeding, toileting, mobility, or safe supervision. A child qualifies based on needs beyond what a same-age child <em>without</em> a disability would need.</p>`,
+    get:`<p>IHSS authorizes paid hours across categories of help, up to monthly maximums:</p>
+    <ul>
+      <li><strong>Personal care</strong> — bathing, dressing, feeding, toileting, moving safely</li>
+      <li><strong>Paramedical services</strong> — tasks a doctor orders that you're trained to do (like giving medications, tube feeds, or catheter care)</li>
+      <li><strong>Domestic help</strong> tied to the child's needs — cleaning, meal prep, laundry</li>
+      <li><strong>Protective Supervision</strong> — see below</li>
+    </ul>
+    <p>The monthly maximum is <strong>283 hours</strong> for recipients assessed as "severely impaired" and <strong>195 hours</strong> for others. Most families get fewer; the number comes from the assessment.</p>
+    <div class="callout key"><span class="lbl">Protective Supervision — often missed, often huge</span><p>If your child has a cognitive or developmental condition that means they could seriously hurt themselves without constant watching, IHSS can pay for <strong>Protective Supervision</strong> — up to those monthly maximums. It's for 24-hour "watching to prevent injury," not routine childcare, and it must be need beyond a same-age child. Many eligible families never hear about it. Ask.</p></div>`,
+    apply:[
+      `<strong>Call your county IHSS or social services office</strong> to apply. You'll complete an application (form SOC 295) and your child's doctor completes a health certification (form SOC 873).`,
+      `<strong>Prepare for the in-home assessment.</strong> A county social worker visits and watches how your child manages the day. Have your child's real hardest day in mind — don't describe their best day.`,
+      `<strong>Walk the social worker through every task</strong> and how much help each takes. If your child needs constant supervision for safety, say so clearly and ask about Protective Supervision.`,
+      `<strong>Get the doctor to document cognitive/safety needs</strong> if you're seeking Protective Supervision — that documentation is decisive.`,
+      `<strong>Enroll as a provider</strong> (if you'll be paid) — background check, orientation, and provider paperwork.`
+    ],
+    long:`<p>Counties are supposed to process IHSS applications within about 30 days, though assessments can take longer. Once approved, hours can sometimes be paid back to the application date.</p>`,
+    deny:`<p>If you're denied, or hours are cut, you can request a <strong>state hearing</strong> — generally within 90 days of the Notice of Action. <strong>If you ask for the hearing before the effective date of a cut, services continue unchanged until the decision</strong> ("aid paid pending"), and you won't owe money back for that time even if you lose. Disability Rights California has a step-by-step IHSS hearings guide.</p>`,
+    tips:[
+      `<strong>Parents of minors:</strong> As of February 2024, California removed the old special rules that required a parent to prove they'd left full-time work or that no other provider was available. Parents are now treated like other providers (background check, orientation, work authorization). Rules can change — confirm with your county.`,
+      `Assessments capture a snapshot. Keep a log of hard days and safety incidents, and ask for a reassessment when needs grow.`,
+      `Protective Supervision is worth a specific, documented request — with the doctor's backing — even if the first answer is no.`,
+      `If your child is on the <a href="#/hcba-waiver">HCBA Waiver</a>, ask about adding <a href="#/get-paid">WPCS</a> hours on top of your IHSS hours.`
+    ],
+    links:[
+      {url:"https://www.cdss.ca.gov/in-home-supportive-services",label:"CDSS — In-Home Supportive Services"},
+      {url:"https://www.disabilityrightsca.org/publications/in-home-supportive-services-protective-supervision",label:"Disability Rights California — IHSS Protective Supervision"},
+      {url:"https://www.disabilityrightsca.org/publications/understanding-the-maximum-amount-of-hours-available-calculating-hours",label:"Disability Rights California — How IHSS hours are calculated"},
+      {url:"https://www.disabilityrightsca.org/publications/ihss-fair-hearings-guide-how-to-prepare-for-ihss-terminations-or-reductions-in-hours",label:"Disability Rights California — IHSS fair hearings guide"}
+    ],
+    footNote:`<p>Parent-provider rules for IHSS changed in February 2024 and could change again. Confirm the current requirements with your county IHSS office.</p>`
+  })
+},
+
+/* ================= REGIONAL CENTERS / LANTERMAN ================= */
+"regional-centers": {
+  title:"Regional Centers & the Lanterman Act",
+  program:true,
+  subtitle:"California's lifelong system for people with developmental disabilities — and one of the few places in the country where these services are a guaranteed entitlement, not a waitlist.",
+  body:()=>programPage({
+    what:`<p>California has 21 nonprofit <strong>regional centers</strong> that arrange lifelong services for people with developmental disabilities, overseen by the state ${abbr('DDS','Department of Developmental Services')} (Department of Developmental Services). The law behind it is the <strong>Lanterman Act</strong>. Regional centers assign each family a service coordinator who helps plan and connect services.</p>
+    <div class="callout win"><span class="lbl">Why this matters so much</span><p>In California, Lanterman Act services are an <strong>entitlement</strong>. Eligible children can't be put on a waiting list for needed services — something DDS itself highlights as setting California apart from most states, where families wait years for a developmental-disability waiver. It's not unlimited, and generic resources (like your health plan or school) are used first, but the door doesn't close on you.</p></div>`,
+    who:`<p>There are two stages:</p>
+    <ul>
+      <li><strong>Birth to 3 — Early Start.</strong> Infants and toddlers with a developmental delay, or a condition likely to cause one (or who are at risk), qualify for <strong>Early Start</strong> early-intervention services. Eligibility is broad at this age.</li>
+      <li><strong>Age 3 and up — Lanterman eligibility.</strong> A child qualifies if they have a "developmental disability" — intellectual disability, cerebral palsy, epilepsy, autism, or a condition closely related to intellectual disability or needing similar care — that began before age 18, is expected to continue, and causes a "substantial disability" (significant limits in major life areas). Not every medically complex child qualifies; it's about developmental disability specifically.</li>
+    </ul>`,
+    get:`<p>Depending on eligibility and need, regional centers can provide or fund:</p>
+    <ul>
+      <li><strong>Service coordination</strong> and an Individual Program Plan (IPP) — your written plan of services</li>
+      <li><strong>Early Start</strong> therapies and developmental services (under 3)</li>
+      <li><strong>Respite care</strong>, so you can rest</li>
+      <li>Day programs, behavioral services, supported living (as your child grows)</li>
+      <li>The <strong>Self-Determination Program</strong> — a voluntary option giving you an individual budget and control over who provides your child's services</li>
+    </ul>`,
+    apply:[
+      `<strong>Under 3?</strong> Call your regional center (or ask your pediatrician for a referral) and request an Early Start evaluation. Say your child has delays or a diagnosis; ask for the intake.`,
+      `<strong>3 or older?</strong> Call your regional center and request an eligibility assessment for Lanterman Act services.`,
+      `<strong>Gather records</strong> — evaluations, diagnoses, school/therapy reports that show your child's developmental functioning.`,
+      `<strong>Build the IPP with real goals.</strong> After eligibility, you meet to write the Individual Program Plan. Bring a wish list; ask for respite specifically.`,
+      `<strong>Ask about the Self-Determination Program</strong> if you want more control over your child's services and providers.`
+    ],
+    long:`<p>Early Start has federal timelines — an evaluation and, if eligible, a service plan within about 45 days of referral. Eligibility for ages 3+ also runs on defined timelines. Because services are an entitlement, the question is usually <em>which</em> services and how much, not whether you'll be seen.</p>`,
+    deny:`<p>If the regional center denies eligibility, or denies/reduces a service, you have the right to a <strong>fair hearing</strong> under the Lanterman Act, with mediation available and "aid paid pending" if you appeal a reduction in time. Disability Rights California publishes a regional center appeals toolkit, and the DDS appeals packet explains the process.</p>`,
+    tips:[
+      `Respite is a real, fundable service — but you often have to ask for it by name and push. Put it in the IPP.`,
+      `If your child qualifies for a regional center <em>and</em> is medically complex, you can pursue the regional center's developmental-disability waiver <em>or</em> the <a href="#/hcba-waiver">HCBA Waiver</a> — ask which fits better; both can deem your child eligible for Medi-Cal on their own income.`,
+      `"Generic resources first" means the regional center may tell you to try Medi-Cal, your school, or your health plan before it pays. Keep those denials — they unlock regional center funding.`,
+      `The Self-Determination Program is powerful for families who want to hire and direct their own team, but it takes setup. Ask early.`
+    ],
+    links:[
+      {url:"https://www.dds.ca.gov/rc/",label:"DDS — find your regional center"},
+      {url:"https://www.dds.ca.gov/services/early-start/what-is-early-start/",label:"DDS — Early Start (birth to 3)"},
+      {url:"https://www.dds.ca.gov/initiatives/sdp/",label:"DDS — Self-Determination Program"},
+      {url:"https://rula.disabilityrightsca.org/rula-book/chapter-2-eligibility-for-regional-center-services/",label:"Disability Rights California — Rights Under the Lanterman Act: eligibility"},
+      {url:"https://www.disabilityrightsca.org/resources/regional-center/regional-center-appeals-and-hearings-toolkit",label:"Disability Rights California — regional center appeals toolkit"}
+    ]
+  })
+},
+
+/* ========================= CCS ========================= */
+"ccs": {
+  title:"California Children's Services (CCS)",
+  program:true,
+  subtitle:"A state program that arranges specialty care and therapy for children with certain serious medical conditions — often at no cost, working alongside Medi-Cal.",
+  body:()=>programPage({
+    what:`<p>${abbr('CCS','California Children\'s Services')} — California Children's Services — helps children under 21 who have specific serious or chronic medical conditions get diagnosis, specialty treatment, case management, and therapy. It's run by ${abbr('DHCS','Department of Health Care Services')} together with county CCS programs.</p>`,
+    who:`<p>CCS eligibility is <strong>diagnosis-based</strong> — it starts with your child having a "CCS-eligible" medical condition. Examples include cerebral palsy, cystic fibrosis, serious heart conditions, cancer, sickle cell disease, hemophilia, spina bifida, and many others. There are also residency and financial rules, but:</p>
+    <ul>
+      <li>Children on Medi-Cal generally meet the financial side.</li>
+      <li>Families with higher incomes may still qualify if the child's medical costs are high.</li>
+    </ul>
+    <p>The heart of it is the condition — if your child has a qualifying diagnosis, ask about CCS.</p>`,
+    get:`<ul>
+      <li><strong>Specialty care</strong> from CCS-approved ("paneled") doctors and hospitals, and Special Care Centers for complex conditions</li>
+      <li><strong>Case management</strong> to authorize and coordinate condition-related care</li>
+      <li><strong>The Medical Therapy Program (MTP)</strong> — physical and occupational therapy at Medical Therapy Units, many located inside public schools, for conditions like cerebral palsy</li>
+    </ul>
+    <div class="callout key"><span class="lbl">Paneled providers</span><p>CCS only pays doctors, hospitals, and centers that are CCS-approved ("paneled"). If you want CCS to cover a specialist, check that they're paneled — or ask CCS to help you find one who is.</p></div>`,
+    apply:[
+      `<strong>Ask for a referral.</strong> Your child's doctor, a hospital, or you can refer to your county CCS program. A diagnosis that looks CCS-eligible is the starting point.`,
+      `<strong>Contact your county CCS office</strong> (find it on the DHCS county-offices page) to open a case and submit medical records.`,
+      `<strong>Get the diagnosis documented.</strong> CCS needs medical reports confirming the eligible condition.`,
+      `<strong>Ask about the Medical Therapy Program</strong> if your child needs ongoing PT/OT for a qualifying condition.`,
+      `<strong>Confirm your specialists are paneled</strong>, or ask CCS to connect you to approved ones.`
+    ],
+    long:`<p>Once records confirm an eligible condition, CCS can authorize condition-related care relatively quickly. Medical Therapy Program enrollment follows an evaluation at a Medical Therapy Unit.</p>`,
+    deny:`<p>If CCS denies eligibility or a service, you can appeal. Because many CCS kids are also on Medi-Cal, a <strong>Medi-Cal state fair hearing</strong> is often the path, and a denied service may also be covered directly by Medi-Cal/EPSDT. Don't take a single "no" as final.</p>`,
+    tips:[
+      `<strong>Whole Child Model counties.</strong> In some counties, CCS services are delivered <em>through your Medi-Cal managed care plan</em> instead of the county CCS office — this is called the Whole Child Model. Which counties are included has changed over time, so check the current DHCS Whole Child Model page for your county rather than assuming.`,
+      `CCS covers care <em>related to the eligible condition</em>. Care for unrelated issues still runs through regular Medi-Cal — so keep both active.`,
+      `At 21, CCS ends. If your child has a qualifying genetic condition, ask early about the <a href="#/when-older">GHPP</a> transition.`,
+      `Medical Therapy Units are often the most stable, expert therapy your child can get — and they're free. Worth pursuing.`
+    ],
+    links:[
+      {url:"https://www.dhcs.ca.gov/services/california-childrens-services/",label:"DHCS — California Children's Services"},
+      {url:"https://www.dhcs.ca.gov/services/california-childrens-services/county-offices-for-california-childrens-services/",label:"DHCS — county CCS offices"},
+      {url:"https://www.dhcs.ca.gov/services/ccs/Pages/MTP.aspx",label:"DHCS — Medical Therapy Program"},
+      {url:"https://www.dhcs.ca.gov/services/california-childrens-services/california-childrens-services-whole-child-model/",label:"DHCS — Whole Child Model (check your county)"}
+    ],
+    footNote:`<p>The list of Whole Child Model counties has expanded over time. Confirm whether your county uses the Whole Child Model on the official DHCS page before assuming how your CCS services are delivered.</p>`
+  })
+},
+
+/* ================= EQUIPMENT, SUPPLIES & FORMULA ================= */
+"equipment": {
+  title:"Equipment, supplies & formula",
+  program:true,
+  subtitle:"Wheelchairs, feeding pumps, diapers past potty-training age, tube formula, and repairs — how Medi-Cal covers them, and how to fight a denial.",
+  body:()=>programPage({
+    what:`<p>Medi-Cal covers <strong>durable medical equipment</strong> (${abbr('DME','Durable Medical Equipment')} — Durable Medical Equipment), medical supplies, and enteral (tube) formula when they're medically necessary. Because of <a href="#/medi-cal">EPSDT</a>, the standard for kids is broad: if it's needed to treat or improve your child's condition, it should be covered — even if it isn't routinely covered for adults.</p>`,
+    who:`<p>Any child on full-scope Medi-Cal can receive medically necessary equipment and supplies with a doctor's order. This includes children who also have private insurance — Medi-Cal often covers what private insurance won't.</p>`,
+    get:`<ul>
+      <li><strong>Durable medical equipment</strong> — wheelchairs, standers, gait trainers, feeding pumps, suction machines, hospital beds, bath and safety equipment</li>
+      <li><strong>Disposable supplies</strong> — feeding bags, catheters, tracheostomy and ostomy supplies, wound care</li>
+      <li><strong>Incontinence supplies</strong> — diapers and pull-ups for children past the usual potty-training age when medically necessary</li>
+      <li><strong>Enteral formula</strong> — tube-feeding and medically necessary specialized formula</li>
+      <li><strong>Repairs and replacements</strong> — equipment that breaks or is outgrown</li>
+    </ul>`,
+    apply:[
+      `<strong>Get a prescription and a letter of medical necessity</strong> from your child's doctor or therapist — the more specific, the better (exact item, why, what happens without it).`,
+      `<strong>Use an enrolled supplier.</strong> A Medi-Cal-enrolled DME/medical supply company submits the request to your plan or to Medi-Cal.`,
+      `<strong>Track the authorization.</strong> Many items need prior authorization; ask your plan for the status and a written decision.`,
+      `<strong>For formula and supplies, set up recurring orders</strong> so you're not re-fighting the same battle monthly.`,
+      `<strong>Keep denial letters.</strong> You need them to appeal — and sometimes to unlock other funding.`
+    ],
+    long:`<p>Simple supplies can be approved in days; custom equipment (like a fitted wheelchair) can take weeks to months between evaluation, quote, authorization, and delivery. Start early, especially for anything custom or as your child grows.</p>`,
+    deny:`<p>Denials are common and very often reversed. Appeal through your plan's grievance process and/or a <strong>Medi-Cal state fair hearing</strong>. File before any deadline; for a replacement of something your child already relies on, appealing in time can keep the current item in use. See the <a href="#/denied">appeals playbook</a>.</p>
+    <div class="callout tip"><span class="lbl">Starter language for an appeal</span><p>You can adapt: <em>"I am appealing the denial of [item] for [child's name], dated [date]. Under EPSDT, Medi-Cal must cover any service or item medically necessary to correct or ameliorate my child's condition. [Item] is medically necessary because [reason]. Without it, [specific harm]. Attached is a letter of medical necessity from [provider]. I request that the denial be overturned, and I am requesting a state fair hearing with aid paid pending."</em> This is a template, not legal advice — adjust to your facts.</p></div>`,
+    tips:[
+      `The phrase that wins DME fights is "medically necessary to correct or ameliorate." Get your provider to use it in writing.`,
+      `Photos and a short "what happens without this" note from you make a doctor's letter far stronger.`,
+      `Ask for equipment that fits the child they'll be in a year, especially for kids who are growing fast.`,
+      `If Medi-Cal is your child's secondary coverage, the primary insurer usually must deny first — keep that denial to move Medi-Cal forward.`
+    ],
+    links:[
+      {url:"https://www.dhcs.ca.gov/services/early-and-periodic-screening-diagnostic-and-treatment/",label:"DHCS — EPSDT / Medi-Cal for Kids & Teens"},
+      {url:"https://www.dhcs.ca.gov/services/medi-cal-resources/medi-cal-for-kids-teens/",label:"DHCS — Medi-Cal for Kids & Teens overview"},
+      {url:"https://www.disabilityrightsca.org",label:"Disability Rights California — appeals resources"}
+    ]
+  })
+},
+
+/* ===================== SCHOOL & THERAPIES ===================== */
+"school": {
+  title:"School & therapies",
+  program:true,
+  subtitle:"School is its own system, with its own rights. Here's how kids with medical complexity get therapies, health supports, and instruction — even when they can't be in the classroom.",
+  body:()=>programPage({
+    what:`<p>Public schools must provide a free, appropriate public education to every child, including those with disabilities. Two legal tools do most of the work: an ${abbr('IEP','Individualized Education Program')} (Individualized Education Program) under special education law, and a ${abbr('504','Section 504 plan')} plan (a Section 504 plan) under civil-rights law.</p>`,
+    who:`<ul>
+      <li><strong>IEP</strong> — for a child who has a qualifying disability <em>and</em> needs specialized instruction. It's the stronger, more detailed plan, and it can include therapies and health services.</li>
+      <li><strong>504 plan</strong> — for a child who has a disability and needs accommodations (like nursing support, schedule changes, or accessibility) but not specialized instruction.</li>
+    </ul>
+    <p>Special education runs birth to 22 in California (Early Start under 3, then preschool and school-age).</p>`,
+    get:`<ul>
+      <li><strong>Related services</strong> — physical, occupational, and speech therapy; and school health/nursing services written into the IEP</li>
+      <li><strong>Home and hospital instruction</strong> — teaching at home or in the hospital when a medical condition keeps your child out of school</li>
+      <li><strong>Low-incidence supports</strong> — specialized equipment and services for vision, hearing, and severe orthopedic needs</li>
+      <li><strong>Accessibility and health accommodations</strong> — from feeding and toileting support to a full-time nurse when needed</li>
+      <li><strong>Extended school year</strong> for students who'd lose skills over long breaks</li>
+    </ul>`,
+    apply:[
+      `<strong>Ask in writing for an evaluation.</strong> A dated email or letter to the school district requesting a special-education assessment starts legal timelines. Keep a copy.`,
+      `<strong>Bring your medical records.</strong> Doctor's letters describing your child's needs help the team write real supports.`,
+      `<strong>Go to the IEP meeting prepared.</strong> Write down your top goals and the services you want (therapies, nursing, home instruction). You're an equal member of the team.`,
+      `<strong>Get it in writing.</strong> If it's not in the IEP or 504 plan, it doesn't have to happen. Ask for services and minutes to be spelled out.`,
+      `<strong>Work with the SELPA.</strong> Your district belongs to a ${abbr('SELPA','Special Education Local Plan Area')} (Special Education Local Plan Area), which oversees special education and can help with low-incidence needs and disputes.`
+    ],
+    long:`<p>After you request an evaluation in writing, California districts generally have set timelines to assess and hold an IEP meeting (typically about 60 days, with some exceptions). Don't let "we're busy" reset the clock — the written request is what counts.</p>`,
+    deny:`<p>Disagree with the school? You have strong rights: you can request an Independent Educational Evaluation, file for mediation or a due process hearing, or file a compliance complaint with the state. A parent training center (see the <a href="#/directory">directory</a>) can walk you through it, often for free.</p>`,
+    tips:[
+      `School services and medical services are separate — your child can get therapy at school <em>and</em> through Medi-Cal/CCS. They don't cancel each other out.`,
+      `If your child is medically fragile and misses a lot of school, ask specifically about <strong>home and hospital instruction</strong> so learning continues.`,
+      `Everything important goes in writing and is dated. It's the difference between a promise and a plan.`,
+      `A parent center or advocate at an IEP meeting changes the tone in your favor. It's not adversarial to bring support.`
+    ],
+    links:[
+      {url:"https://www.cde.ca.gov/sp/se/",label:"California Department of Education — Special Education"},
+      {url:"https://www.disabilityrightsca.org/publications/special-education-rights-and-responsibilities-serr-manual",label:"Disability Rights California — Special Education Rights (SERR) manual"},
+      {url:"https://www.php.com",label:"Parents Helping Parents — IEP support (example parent center)"}
+    ]
+  })
+},
+
+/* ======================= WHEN YOU'RE DENIED ======================= */
+"denied": {
+  title:"When you're denied",
+  dated:true,
+  subtitle:"A denial is a document, not a destiny. Almost every program here has an appeal — and if you act fast, your child often keeps services while you fight.",
+  body:()=>`<div class="reading">
+    <div class="callout win"><span class="lbl">The most important rule on this page</span><p><strong>Appeal before the change takes effect.</strong> For most of these programs, if you file your appeal before the date services are set to stop or shrink, they keep going unchanged until a decision. This is called <strong>"aid paid pending."</strong> The deadline on your notice is the whole ballgame — put it on your calendar the day the letter arrives.</p></div>
+
+    <h2>First moves, no matter the program</h2>
+    <ol class="steps">
+      <li><strong>Read the notice for two things:</strong> the reason for the denial, and the deadline to appeal. Highlight both.</li>
+      <li><strong>Ask for it in writing</strong> if you got the "no" by phone. You can't appeal a denial you can't point to.</li>
+      <li><strong>File before the effective date</strong> to keep services during the appeal.</li>
+      <li><strong>Gather your evidence:</strong> a letter of medical necessity, your logs of your child's needs, and the denial itself.</li>
+      <li><strong>Get free help early</strong> — you don't have to do this alone (see below).</li>
+    </ol>
+
+    <h2>The appeal by program</h2>
+
+    <h3>Medi-Cal (health plan services, nursing, equipment, EPSDT)</h3>
+    <p>For managed care, you usually file a <strong>grievance/appeal with your plan first</strong>, then can request a <strong>Medi-Cal state fair hearing</strong>. You can also ask for an <strong>Independent Medical Review</strong> for medical-necessity denials. File the state hearing before the effective date for aid paid pending. Deadline to request a state hearing is generally 90 days from the notice.</p>
+
+    <h3>IHSS (hours cut, denial, protective supervision)</h3>
+    <p>Request a <strong>state hearing</strong> through the California Department of Social Services — generally within 90 days of the Notice of Action. File before the effective date and your hours continue during the appeal. Disability Rights California has a step-by-step IHSS hearings guide.</p>
+
+    <h3>CCS (eligibility or service denial)</h3>
+    <p>Appeal the county/state CCS decision; because most CCS kids are also on Medi-Cal, a <strong>Medi-Cal state fair hearing</strong> is often available too — and a service CCS won't cover may still be covered by Medi-Cal/EPSDT. Try both doors.</p>
+
+    <h3>Regional center (eligibility, service, or reduction)</h3>
+    <p>Regional center decisions get a <strong>Lanterman Act fair hearing</strong>, with mediation available. Appeal a reduction in time and services continue pending the decision. Disability Rights California publishes an appeals toolkit, and DDS has an appeals information packet.</p>
+
+    <h3>School (IEP / 504 disagreements)</h3>
+    <p>You can request an <strong>Independent Educational Evaluation</strong>, ask for <strong>mediation</strong>, file for a <strong>due process hearing</strong>, or file a <strong>compliance complaint</strong> with the state. (<a href="#/school">School & therapies →</a>)</p>
+
+    <h2>Free help — use it</h2>
+    <p>You are not expected to know how to do this. Real help exists, much of it free:</p>
+    <ul>
+      <li><strong>Disability Rights California</strong> — California's protection & advocacy agency, with self-help guides and, in some cases, direct help. 1-800-776-5746, <a href="https://www.disabilityrightsca.org" target="_blank" rel="noopener noreferrer">disabilityrightsca.org</a></li>
+      <li><strong>Your local legal aid office</strong> — many handle Medi-Cal, IHSS, and regional center appeals for free.</li>
+      <li><strong>Parent training centers and Family Resource Centers</strong> — coaching for school and service appeals. See the <a href="#/directory">directory</a>.</li>
+    </ul>
+
+    <div class="callout tip"><span class="lbl">Mindset from families who've been here</span><p>Denials are routine — sometimes almost automatic — and a huge share get overturned. Being denied doesn't mean you did anything wrong or that your child doesn't qualify. It means it's time for the next step. Stay calm, keep dates, and keep going.</p></div>
+    <div class="meta"><span class="reviewed">Last reviewed: ${esc(SITE.reviewed)}</span><p style="margin:.7rem 0 0">Educational information only — not legal advice. Deadlines and procedures change; confirm with the agency or a legal aid provider.</p></div>
+  </div>`
+},
+
+/* ===================== WHAT HAPPENS WHEN OLDER ===================== */
+"when-older": {
+  title:"What happens when they're older",
+  dated:true,
+  subtitle:"An age-by-age roadmap. The programs that carry your child shift at predictable moments — plan for them and nothing falls through the floor.",
+  body:()=>`<div class="reading">
+    <p>Here's the terrain ahead. You don't need to act on all of it now — just know what's coming so the big transitions don't ambush you.</p>
+
+    <h2>Birth to 3 — Early Start</h2>
+    <ul>
+      <li>Get an <a href="#/regional-centers">Early Start</a> referral for early-intervention therapies.</li>
+      <li>Apply for <a href="#/medi-cal">Medi-Cal</a>; if income is too high, start the <a href="#/hcba-waiver">HCBA Waiver</a> path.</li>
+      <li>Ask your doctor about <a href="#/ccs">CCS</a> if your child has a qualifying condition.</li>
+    </ul>
+
+    <h2>Age 3 — the first big handoff</h2>
+    <ul>
+      <li>Early Start ends. Your child is assessed for ongoing <a href="#/regional-centers">regional center</a> (Lanterman) eligibility.</li>
+      <li>The school district takes over developmental services through a <strong>preschool IEP</strong>. Request the evaluation in writing before the third birthday. (<a href="#/school">School →</a>)</li>
+    </ul>
+
+    <h2>School entry (around 5)</h2>
+    <ul>
+      <li>Update the <a href="#/school">IEP</a> for kindergarten — therapies, nursing, transportation, accessibility.</li>
+      <li>Apply for <a href="#/ihss">IHSS</a> if you haven't; ask about <strong>Protective Supervision</strong> for a child who needs constant watching.</li>
+    </ul>
+
+    <h2>Ages 14–16 — transition planning starts</h2>
+    <ul>
+      <li>By law, the IEP must include an <strong>Individual Transition Plan (ITP)</strong> by age 16 — planning for life after school (work, independence, adult services). Start the conversation at 14.</li>
+      <li>Ask the regional center about adult-services and about the <a href="#/regional-centers">Self-Determination Program</a>.</li>
+    </ul>
+
+    <h2>Age 18 — legal adulthood</h2>
+    <div class="callout key"><span class="lbl">The income rules flip in your child's favor</span><p><strong>${abbr('SSI','Supplemental Security Income')} — Supplemental Security Income.</strong> Before 18, your family income counts against your child's SSI. At 18, Social Security re-checks eligibility using <em>adult</em> rules and looks only at your child's <strong>own</strong> income and assets. Many young people who didn't qualify as kids <em>do</em> qualify at 18 — and SSI comes with automatic Medi-Cal in California. Apply at 18 even if you were turned down before.</p></div>
+    <ul>
+      <li><strong>IHSS changes</strong> as your child becomes an adult recipient; review provider arrangements.</li>
+      <li><strong>Decision-making.</strong> At 18 your child is legally an adult. Consider the <em>least restrictive</em> options first — <strong>supported decision-making</strong> and powers of attorney — before conservatorship, which is a bigger legal step. Get advice specific to your child.</li>
+      <li>Open or review a <strong><a href="#/directory">CalABLE</a></strong> account and any special needs trust so savings don't cost your child their benefits.</li>
+    </ul>
+
+    <h2>Age 21 — aging out of children's programs</h2>
+    <div class="callout warn"><span class="lbl">Several things change at once — prepare early</span>
+    <ul style="margin:0">
+      <li><strong><a href="#/ccs">CCS</a> ends at 21.</strong> If your child has a qualifying genetic condition (like cystic fibrosis, hemophilia, or sickle cell disease), ask about transitioning to the <strong>${abbr('GHPP','Genetically Handicapped Persons Program')} — Genetically Handicapped Persons Program</strong>, which serves adults with certain conditions.</li>
+      <li><strong>EPSDT ends at 21.</strong> Adult Medi-Cal is still robust but no longer carries the "any medically necessary service under 21" standard. Line up adult coverage and providers before the birthday.</li>
+      <li><strong>Find adult specialists</strong> who'll take your child's complexity — this is often the hardest part. Start a year ahead and ask your pediatric team for warm handoffs.</li>
+      <li>The <a href="#/regional-centers">regional center</a> continues into adulthood if your child is eligible — lean on your service coordinator through this transition.</li>
+    </ul></div>
+
+    <div class="callout tip"><span class="lbl">One habit that helps at every age</span><p>Keep a single up-to-date document: diagnoses, medications, equipment, providers, and which programs your child is enrolled in. Every transition asks for the same information — having it ready turns weeks of scrambling into an afternoon.</p></div>
+    <div class="meta"><span class="reviewed">Last reviewed: ${esc(SITE.reviewed)}</span><p style="margin:.7rem 0 0">Educational information only — not medical or legal advice. Programs and ages/rules change; verify with each agency.</p></div>
+  </div>`
+},
+
+/* ============= PALLIATIVE / HOSPICE / CONCURRENT CARE ============= */
+"palliative": {
+  title:"Palliative care, hospice & concurrent care",
+  program:true,
+  subtitle:"Pediatric palliative care is an extra layer of support for children with serious illness — and in California, your child does not have to give up treatment to get hospice.",
+  body:()=>programPage({
+    what:`<p><strong>Pediatric palliative care</strong> is specialized support for children living with a serious illness. It focuses on comfort, quality of life, symptom relief, and helping your family cope and make decisions. Here's what it <em>isn't</em>: it is not giving up, and it is not only for the end of life. A child can receive palliative care for years, alongside treatment aimed at helping them live longer and better.</p>`,
+    who:`<p>Any child with a serious or complex illness can benefit — regardless of prognosis, and at any stage. You can ask for a palliative care consult through your child's hospital or specialty team. It doesn't replace your child's other doctors; it adds a team focused on comfort and support.</p>`,
+    get:`<ul>
+      <li><strong>Expert symptom management</strong> — pain, breathing, feeding tolerance, sleep, agitation</li>
+      <li><strong>Help with decisions</strong> — understanding options and matching care to your family's goals</li>
+      <li><strong>Coordination and support</strong> — for your child and for you and your other kids</li>
+      <li><strong>Hospice care</strong> when appropriate — comfort-focused care, at home or in a facility</li>
+    </ul>
+    <div class="callout win"><span class="lbl">Concurrent care — a right that surprises many families</span><p>Under a federal law (section 2302 of the Affordable Care Act), a child under 21 on Medi-Cal or CHIP who elects <strong>hospice</strong> can <strong>keep receiving treatment for their illness at the same time</strong>. This is called <strong>concurrent care</strong>, and it's different from adult hospice, where you generally must choose one or the other. Your child does not have to stop disease-directed treatment to get the comfort support of hospice.</p></div>`,
+    apply:[
+      `<strong>Ask for a palliative care consult</strong> — through your child's hospital, specialty clinic, or pediatrician. You can request it yourself; you don't need to wait to be offered.`,
+      `<strong>Name your goals.</strong> Tell the team what matters most for your child and family — that's what they build around.`,
+      `<strong>Ask specifically about concurrent care</strong> if hospice comes up, so you know your child can keep treatment.`,
+      `<strong>Ask about community-based palliative care</strong> and in-home support available through Medi-Cal, so care isn't only hospital-based.`,
+      `<strong>Loop in your other programs</strong> — nursing, IHSS, and respite all still apply and can ease day-to-day care.`
+    ],
+    long:`<p>A palliative care consult can often be arranged quickly once requested — sometimes during a hospital stay or within days in clinic. Hospice enrollment is arranged with a hospice provider when you and your team decide it fits.</p>`,
+    deny:`<p>If a palliative or hospice-related service is denied, the same Medi-Cal appeal rights apply — grievance with your plan and a state fair hearing (<a href="#/denied">appeals playbook</a>). Concurrent care for children is a federal right; if a plan says your child must give up treatment to get hospice, push back and get help.</p>`,
+    tips:[
+      `Palliative care alongside treatment is associated with better quality of life. Asking for it early is a strength, not a surrender.`,
+      `You can accept comfort support and still pursue every treatment you want. Concurrent care means "both," not "either."`,
+      `Palliative teams are often your best allies in coordinating the maze of programs on this site — let them help.`,
+      `Bereavement support exists whether or not your child is on hospice. See the <a href="#/directory">grief & bereavement resources</a>.`
+    ],
+    links:[
+      {url:"https://www.medicaid.gov/Federal-Policy-Guidance/downloads/SMD10018.pdf",label:"CMS — guidance on concurrent care for children (ACA §2302)"},
+      {url:"https://www.dhcs.ca.gov/services/medi-cal-resources/medi-cal-for-kids-teens/",label:"DHCS — Medi-Cal for Kids & Teens (benefits under 21)"},
+      {url:"https://courageousparentsnetwork.org",label:"Courageous Parents Network — family support"}
+    ]
+  })
+},
+
+/* ========================= DIRECTORY ========================= */
+directory: {
+  title:"Resource directory",
+  dated:true,
+  subtitle:"Real, verified California and national organizations. Search by name or need, or filter by category. Many organizations here also serve Spanish-speaking families — try searching “Spanish.”",
+  body:()=>`
+    <div class="dir-controls">
+      <label for="dirSearch" class="visually-hidden">Search resources</label>
+      <input id="dirSearch" class="dir-search" type="search" placeholder="Search by name, need, or place — try “respite” or “Spanish”" autocomplete="off" spellcheck="false">
+      <div class="dir-filters" role="group" aria-label="Filter by category">
+        <button class="chip" data-cat="All" aria-pressed="true">All</button>
+        ${DIR_CATEGORIES.map(c=>`<button class="chip" data-cat="${esc(c)}" aria-pressed="false">${esc(c)}</button>`).join("")}
+      </div>
+    </div>
+    <p class="dir-count" id="dirCount" aria-live="polite"></p>
+    <div class="dir-grid" id="dirGrid"></div>
+    <div class="reading"><div class="meta"><span class="reviewed">Links compiled: ${esc(SITE.reviewed)}</span><p style="margin:.7rem 0 0">We list only real organizations and never invent phone numbers or links. Details change — verify before you rely on them. To suggest a resource, see <a href="#/about">About</a>.</p></div></div>`
+},
+
+/* ========================= STORIES ========================= */
+stories: {
+  title:"Stories",
+  dated:true,
+  subtitle:"Family stories — coming soon.",
+  body:()=>`<div class="reading">
+    <div class="callout key"><span class="lbl">Coming soon</span><p>This is where California families will share what worked, what didn't, and what they wish they'd known sooner. We're building it carefully, with privacy and consent front and center.</p></div>
+    <h2>Want to share your story?</h2>
+    <p>If you're a parent or caregiver of a medically complex child in California and you'd like to help another family feel less alone, we'd be honored to hear from you. Stories will only be published with your clear permission, and you decide how much to share and whether to use your name.</p>
+    <p>Check the <a href="#/about">About</a> page for how to get in touch. Nothing you send is published without your say-so.</p>
+    <div class="callout tip"><span class="lbl">A gentle note</span><p>You do not owe anyone your story. Share only if and when it feels right for you.</p></div>
+  </div>`
+},
+
+/* ========================= ADVOCACY ========================= */
+advocacy: {
+  title:"Advocacy",
+  dated:true,
+  subtitle:"The programs on this site exist because families spoke up. Here's how to add your voice — on your own schedule, at your own comfort level.",
+  body:()=>`<div class="reading">
+    <p>You don't have to become a full-time advocate to make a difference. Small, honest actions from real families move policy more than almost anything else. Pick what fits your energy.</p>
+
+    <h2>Ways to speak up</h2>
+    <ul>
+      <li><strong>Tell your story to decision-makers.</strong> Your state legislators and county supervisors set budgets for IHSS, regional centers, and Medi-Cal. A short, specific message about your child lands harder than any statistic.</li>
+      <li><strong>Give public comment.</strong> Regional center boards, your Medi-Cal managed care plan, and state agencies (DHCS, DDS, CDSS) hold public meetings. You can attend and speak — in person or often by phone.</li>
+      <li><strong>Join a family coalition.</strong> Groups like <a href="#/directory">Family Voices of California</a> organize families, track legislation, and make it easy to weigh in.</li>
+      <li><strong>Report what's broken.</strong> When you hit a systemic barrier — unstaffed nursing hours, impossible waitlists — tell Disability Rights California and your legislators. Patterns drive change.</li>
+      <li><strong>Vote and register others.</strong> Disability and caregiving issues are on the ballot more often than people think.</li>
+    </ul>
+
+    <div class="callout tip"><span class="lbl">Making your message stick</span><p>Be brief, be specific, be human. "My daughter is approved for 40 hours of home nursing a week and we can staff eight" tells a policymaker more than a page of argument. Say what happened, what you need, and what you're asking them to do.</p></div>
+
+    <h2>Advocacy toolkit</h2>
+    <div class="callout key"><span class="lbl">Link coming soon</span><p>A companion advocacy toolkit with templates and step-by-step guides is on the way. The direct link will be added here once it's live.</p></div>
+
+    <div class="meta"><span class="reviewed">Last reviewed: ${esc(SITE.reviewed)}</span><p style="margin:.7rem 0 0">Educational information only — not legal advice.</p></div>
+  </div>`
+},
+
+/* ========================= ABOUT ========================= */
+about: {
+  title:"About & disclaimer",
+  dated:true,
+  subtitle:"Who runs this site, why it exists, and the important fine print.",
+  body:()=>`<div class="reading">
+    <h2>Why this exists</h2>
+    <p>Families raising children with medical complexity in California spend enormous energy just figuring out which programs exist and how to reach them. The information is scattered across dozens of government pages written for caseworkers, not parents. This site tries to translate it — into plain language, from the point of view of a family sitting at the kitchen table (or the hospital hallway) trying to get their child what they need.</p>
+    <p>It's built by a California pediatric palliative and complex-care physician, drawing on years of walking alongside families through exactly these systems. The goal is simple: fewer families missing help they qualify for.</p>
+
+    <h2>What this site is — and isn't</h2>
+    <ul>
+      <li>It <strong>is</strong> an independent, educational guide and resource directory.</li>
+      <li>It <strong>is not</strong> a government agency, a law firm, or a medical practice.</li>
+      <li>It <strong>is not</strong> affiliated with any organization in California or in other states, and it is not a nonprofit.</li>
+      <li>It takes no donations, sells nothing, and runs no ads.</li>
+    </ul>
+
+    <h2>How we handle facts</h2>
+    <p>We verify program details against official California sources (DHCS, CDSS, DDS, and county programs) and link the official pages so you can confirm and dig deeper. We list only real organizations and never invent phone numbers or web addresses. Even so, these programs change constantly — <strong>always confirm the current rules with the agency before you rely on them.</strong></p>
+
+    <h2>Privacy</h2>
+    <p>This site uses no cookies, no analytics, and no trackers. It doesn't collect anything about you. Everything runs in your browser.</p>
+
+    <h2>Get in touch</h2>
+    <p>To suggest a resource, flag something out of date, or ask about sharing your story, use the contact method that will be posted here. We read what families send us.</p>
+
+    <div class="callout warn"><span class="lbl">Full disclaimer</span>
+      <p>The information on this site is provided for general educational purposes only and is <strong>not medical, legal, or financial advice</strong>. It is not a substitute for professional judgment or for guidance from the relevant agency, your child's healthcare providers, or a qualified attorney. Program rules, eligibility, dollar amounts, contact information, and web links change frequently and may be out of date. We make no guarantee that any program will cover a given service or that any organization listed will meet your needs. Always verify details directly with the agency or organization. Use of this site does not create any professional relationship. Any action you take based on this information is at your own discretion.</p>
+    </div>
+
+    <div class="meta"><span class="reviewed">Last reviewed: ${esc(SITE.reviewed)}</span><p style="margin:.7rem 0 0">Educational information only — not medical or legal advice. Programs change; always verify with the agency.</p></div>
+  </div>`
+}
+
+});
+</script>
+
+<script id="directory-data">
+/* Verified, real entries only. Phone numbers included ONLY where confirmed.
+   Categories match DIR_CATEGORIES. Links compiled July 2026 — verify before relying. */
+function buildDirectory(){
+  const D = [
+    /* ---- Children's hospitals ---- */
+    {name:"Children's Hospital Los Angeles (CHLA)",category:"Children's hospitals",region:"Los Angeles / Southern California",url:"https://www.chla.org",phone:"",languages:"English, Spanish, interpreter services",description:"Freestanding pediatric academic medical center with comprehensive complex- and specialty-care programs."},
+    {name:"Children's Hospital of Orange County (CHOC)",category:"Children's hospitals",region:"Orange County",url:"https://www.choc.org",phone:"",languages:"English, Spanish, interpreter services",description:"Pediatric health system serving Orange County, including complex-care and specialty programs."},
+    {name:"Rady Children's Hospital – San Diego",category:"Children's hospitals",region:"San Diego region",url:"https://www.rchsd.org",phone:"",languages:"English, Spanish, interpreter services",description:"The largest children's hospital in the San Diego region, with full pediatric specialty services."},
+    {name:"UCSF Benioff Children's Hospitals (SF & Oakland)",category:"Children's hospitals",region:"San Francisco Bay Area",url:"https://www.ucsfbenioffchildrens.org",phone:"",languages:"English, Spanish, interpreter services",description:"Two-campus UCSF pediatric system offering advanced complex and critical care."},
+    {name:"Lucile Packard Children's Hospital Stanford",category:"Children's hospitals",region:"Palo Alto / Bay Area",url:"https://www.stanfordchildrens.org",phone:"",languages:"English, Spanish, interpreter services",description:"Stanford Medicine children's hospital specializing in high-acuity pediatric and maternal care."},
+    {name:"Valley Children's Healthcare",category:"Children's hospitals",region:"Central Valley (Madera / Fresno)",url:"https://www.valleychildrens.org",phone:"",languages:"English, Spanish, interpreter services",description:"Central California's freestanding children's hospital, serving a large multi-county region."},
+    {name:"Loma Linda University Children's Hospital",category:"Children's hospitals",region:"Inland Empire",url:"https://lluch.org",phone:"",languages:"English, Spanish, interpreter services",description:"Children's hospital serving the Inland Empire and beyond with pediatric subspecialty care."},
+    {name:"UC Davis Children's Hospital",category:"Children's hospitals",region:"Sacramento / Northern California",url:"https://health.ucdavis.edu/children",phone:"",languages:"English, Spanish, interpreter services",description:"Academic children's hospital serving the greater Sacramento region and inland Northern California."},
+    {name:"Miller Children's & Women's Hospital Long Beach",category:"Children's hospitals",region:"Long Beach / Los Angeles County",url:"https://www.millerchildrens.memorialcare.org",phone:"",languages:"English, Spanish, interpreter services",description:"One of the region's few dedicated children's hospitals, with a range of pediatric specialty programs."},
+
+    /* ---- Rights & legal help ---- */
+    {name:"Disability Rights California (DRC)",category:"Rights & legal help",region:"Statewide",url:"https://www.disabilityrightsca.org",phone:"1-800-776-5746",languages:"English, Spanish, multilingual materials",description:"California's protection & advocacy agency. Free self-help guides and, in some cases, direct help on IHSS, regional centers, special education, and Medi-Cal appeals."},
+
+    /* ---- Family support organizations ---- */
+    {name:"Family Voices of California",category:"Family support organizations",region:"Statewide",url:"https://www.familyvoicesofca.org",phone:"(415) 282-7494",languages:"English, Spanish",description:"Statewide collaborative of parent-run centers supporting families of children and youth with special health care needs."},
+
+    /* ---- Family Resource Centers ---- */
+    {name:"Family Resource Centers Network of California (FRCNCA)",category:"Family Resource Centers",region:"Statewide",url:"https://frcnca.org",phone:"1-800-515-2229",languages:"English, Spanish, multilingual",description:"Coalition of California's Early Start Family Resource Centers, offering parent-to-parent support. Referral line: 1-800-515-BABY."},
+    {name:"California Early Start Family Resource Centers (DDS directory)",category:"Family Resource Centers",region:"Statewide",url:"https://www.dds.ca.gov/services/early-start/family-resource-center/",phone:"",languages:"Multilingual",description:"Official state directory of Early Start Family Resource Centers, each linked to a regional center."},
+    {name:"California Family Empowerment Centers (FEC)",category:"Family Resource Centers",region:"Statewide",url:"https://californiafamilyempowermentcenters.org",phone:"",languages:"Multilingual",description:"State-funded centers providing training and support to families of children with disabilities, ages 3–22."},
+
+    /* ---- Parent training centers ---- */
+    {name:"Support for Families of Children with Disabilities (SFCD)",category:"Parent training centers",region:"San Francisco / Bay Area",url:"https://supportforfamilies.org",phone:"(415) 920-5040",languages:"English, Spanish, Cantonese",description:"San Francisco parent-run center for families of children with any disability or special health need."},
+    {name:"Matrix Parent Network & Resource Center",category:"Parent training centers",region:"North Bay (Marin, Napa, Solano, Sonoma)",url:"https://www.matrixparents.org",phone:"",languages:"English, Spanish",description:"Serves families of children ages 0–26 with disabilities in the North Bay counties."},
+    {name:"Parents Helping Parents (PHP)",category:"Parent training centers",region:"Santa Clara / Bay Area",url:"https://www.php.com",phone:"",languages:"English, Spanish, Vietnamese",description:"San Jose–based family resource and parent-training center for children and adults with any special need."},
+    {name:"Team of Advocates for Special Kids (TASK)",category:"Parent training centers",region:"Southern California (6 counties)",url:"https://taskca.org",phone:"(714) 533-8275",languages:"English, Spanish",description:"Anaheim-based parent-training center serving all ages and disabilities across six Southern California counties."},
+    {name:"Exceptional Family Resource Center (EFRC)",category:"Parent training centers",region:"San Diego / Imperial",url:"https://efrconline.org",phone:"1-800-281-8252",languages:"English, Spanish",description:"San Diego family resource and parent-training center for families of children with disabilities."},
+
+    /* ---- Spanish-language supports ---- */
+    {name:"Fiesta Educativa",category:"Spanish-language supports",region:"Southern California + San Jose",url:"https://fiestaeducativa.org",phone:"",languages:"Spanish (primary), English",description:"Since 1978, informs and assists Latino families in getting services for children with special needs. Tip: many organizations in this directory also serve Spanish-speaking families — search “Spanish.”"},
+
+    /* ---- Respite & camps ---- */
+    {name:"The Painted Turtle",category:"Respite & camps",region:"Lake Hughes, CA (statewide referral)",url:"https://www.thepaintedturtle.org",phone:"",languages:"English, Spanish",description:"Free SeriousFun camp for children with chronic and life-threatening medical conditions, plus family weekends."},
+    {name:"Camp Ronald McDonald for Good Times",category:"Respite & camps",region:"Southern California",url:"https://www.rmhcsc.org/camp",phone:"",languages:"English, Spanish",description:"Free camp for children with cancer and their families; a program of RMHC of Southern California."},
+    {name:"Via Services – Camp Via West",category:"Respite & camps",region:"Cupertino / San Jose (Bay Area)",url:"https://viaservices.org",phone:"",languages:"English, Spanish",description:"Year-round day and overnight camp with residential respite for youth with developmental disabilities."},
+
+    /* ---- Transportation ---- */
+    {name:"Medi-Cal Transportation (NEMT & NMT)",category:"Transportation",region:"Statewide (benefit)",url:"https://www.dhcs.ca.gov/services/medi-cal-resources/transportation-services/",phone:"",languages:"English, Spanish (through your plan)",description:"Medi-Cal covers non-emergency medical transportation (NEMT) and non-medical transportation (NMT) — rides to covered appointments. Arrange through your managed care plan."},
+
+    /* ---- Financial help ---- */
+    {name:"Social Security Administration – SSI",category:"Financial help",region:"National",url:"https://www.ssa.gov/benefits/disability/",phone:"1-800-772-1213",languages:"English, Spanish, interpreter services",description:"Federal agency that runs Supplemental Security Income (SSI), monthly cash support for children and adults with disabilities and low income/resources."},
+    {name:"CalABLE",category:"Financial help",region:"Statewide (California program)",url:"https://calable.ca.gov",phone:"1-833-225-2253",languages:"Support in many languages",description:"California's tax-advantaged ABLE savings accounts. Savings up to program limits don't count against SSI or Medi-Cal. Disability onset must be before age 46 (as of 2026)."},
+    {name:"Special Needs Alliance",category:"Financial help",region:"National (attorney directory)",url:"https://www.specialneedsalliance.org",phone:"",languages:"English",description:"National nonprofit of special-needs planning attorneys. Neutral consumer information about special needs trusts (this site does not endorse any attorney)."},
+
+    /* ---- Grief & bereavement ---- */
+    {name:"Courageous Parents Network (CPN)",category:"Grief & bereavement",region:"National (online)",url:"https://courageousparentsnetwork.org",phone:"",languages:"English",description:"Parent-created videos and guides for families caring for a seriously ill child, and for families grieving a child's death."},
+    {name:"The Compassionate Friends",category:"Grief & bereavement",region:"National (chapters across California)",url:"https://www.compassionatefriends.org",phone:"1-877-969-0010",languages:"English, Spanish",description:"Peer support for families after the death of a child, grandchild, or sibling; local chapters and online groups."},
+  ];
+  DIRECTORY.push(...D);
+}
+</script>
+
+</body>
+</html>
