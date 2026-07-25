@@ -55,6 +55,7 @@ src/
   App.test.tsx               Interaction and privacy behavior checks
 scripts/audit.mjs            Static integrity checks
 public/vr/                   Standalone "Virtual reality & pain" companion page
+public/quiet-room/           "The Quiet Room" — serious-conversation training simulator
 review-package/              Clinical, evidence, accessibility, and co-design handoff
 docs/                        Production build, served by GitHub Pages
 ```
@@ -64,6 +65,14 @@ docs/                        Production build, served by GitHub Pages
 `public/vr/` is a self-contained, framework-free companion page — *"Virtual reality & pain: real tool, honest limits"* — reachable from the main site footer and served at `/#` → `vr/` (for example `https://<host>/vr/`). Vite copies `public/` verbatim into `docs/` on build, so `npm run build` ships it to `docs/vr/` automatically.
 
 It reuses the main design system (same tokens, light/dark, text-size, and reduced-motion controls) and adds original, dependency-free interactive demos in vanilla JavaScript: a pain "volume knob" mixer, a 20-second limited-attention experiment, a toggleable spinal-gate pathway diagram, and a drag-to-look panorama. Every claim links to a numbered, filterable evidence card. All 21 citations are real, published studies (PubMed IDs included) and were checked for this draft; certainty is stated honestly — strong for procedural/acute pain, deliberately early and adjunctive for chronic pain. The page is teen-first with a candid parents-and-caregivers section, keeps the education-not-advice boundary and a no-JavaScript emergency fallback, and stores no health answers. Like the rest of the site, it is a draft awaiting clinical and teen review before public release; reverify evidence links and safety numbers before release.
+
+## The Quiet Room — serious-conversation simulator
+
+`public/quiet-room/` is a **separate, standalone application** (not part of the teen guide): *The Quiet Room*, a training simulator where pediatric clinicians practice hard serious-illness family conversations — breaking bad news, goals of care, code status, death notification, withdrawal of life-sustaining therapy, and conflict/trust repair — against an AI that role-plays the family, then receive a palliative-care coach's line-by-line debrief. It ships seventeen scenarios across Residents, PICU, NICU, Peds ED, Neurology, and Oncology, each grounded in a communication framework (SPIKES, NURSE, REMAP, Ask-Tell-Ask, wish/worry, the Serious Illness Conversation Guide), with three difficulty settings, an in-room pocket-card reference, a live "coach whisper," and a structured six-domain debrief. Every family is simulated — no real patients — and it is training, not medical advice.
+
+It is a single self-contained HTML file — `public/quiet-room/index.html` — with React bundled in and Tailwind precompiled; `npm run build` copies it to `docs/quiet-room/`, so it deploys at `/quiet-room/` on GitHub Pages. It is generated from a React source artifact (`thequietroom.jsx`) by bundling with esbuild and compiling Tailwind, then inlining both into the HTML shell; the seventeen scenarios, frameworks, and coaching/debrief prompts are carried over from that artifact verbatim.
+
+Because the simulated family and coach need a live language model, the page uses the viewer's own Anthropic API key: entered once, stored only in that browser's `localStorage`, and sent directly to Anthropic (with the `anthropic-dangerous-direct-browser-access` header) and to no one else. It calls Claude Sonnet. No transcripts or keys are sent anywhere but Anthropic; only display-level session summaries (scenario, rating, next step) are kept in local storage. The model ID and key handling live in the bundled `callClaude` function; regenerate the self-contained file after any change.
 
 ## Editing evidence and content
 
