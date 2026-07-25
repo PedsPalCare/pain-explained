@@ -142,6 +142,7 @@ export function SiteFooter() {
           <div><strong>Learn</strong><a href="#/pain-basics">What pain is</a><a href="#/signal">Follow a signal</a><a href="#/treatment">Treatment toolbox</a></div>
           <div><strong>Use</strong><a href="#/toolkit">Build my toolkit</a><a href="#/talk">Talk about pain</a><a href="#/faq">FAQ</a></div>
           <div><strong>Trust</strong><a href="#/sources">Sources & methods</a><a href="#/safety">Safety</a><a href="#/sources?section=privacy">Privacy</a></div>
+          <div><strong>Explore</strong><a href="vr/index.html">Virtual reality &amp; pain</a></div>
         </div>
       </div>
       <div className="footer-bottom">

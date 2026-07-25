@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="How virtual reality helps with pain during procedures and in chronic pain care — an honest, evidence-linked guide for teens and families." />
+    <meta name="theme-color" content="#f7f5f0" />
+    <meta name="referrer" content="no-referrer" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230f5d62'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23dcecea' stroke-width='2.5'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Pain, Explained · Virtual Reality — Does It Really Help?</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <noscript>
+      <div style="max-width: 48rem; margin: 2rem auto; padding: 1.25rem 1.5rem; border: 1px solid #d8d8d0; border-radius: 16px; font: 17px/1.6 system-ui, sans-serif; color: #172b32; background: #fffdf8;">
+        <p style="font-weight: 800; color: #9b292f; margin: 0 0 .4rem;">Emergency help</p>
+        <p>The demos on this page need JavaScript, but the important safety message does not: call your local emergency number for danger to life. In the US or Canada, call or text <strong>988</strong> for a mental-health crisis.</p>
+        <p style="margin-bottom: 0;">The rest of this page still reads without JavaScript. It is education, not medical advice, and cannot diagnose you.</p>
+      </div>
+    </noscript>
+
+    <div class="review-banner" role="note">
+      <span class="review-dot" aria-hidden="true"></span>
+      Draft companion page — awaiting clinical and teen review before public release
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="../index.html">
+          <span class="logo-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>Pain, <strong>Explained</strong></span>
+          <span class="vr-tag">VR</span>
+        </a>
+        <div class="header-actions">
+          <button type="button" id="toggle-theme" class="icon-button" aria-pressed="false" aria-label="Switch color theme">
+            <span aria-hidden="true">◐</span><span class="button-text">Dark</span>
+          </button>
+          <button type="button" id="toggle-size" class="icon-button" aria-label="Text size: standard">
+            <span class="button-text" aria-hidden="true">A</span>
+          </button>
+          <button type="button" id="toggle-motion" class="icon-button" aria-pressed="false" aria-label="Reduce motion">
+            <span aria-hidden="true">✳</span><span class="button-text">Calm motion</span>
+          </button>
+        </div>
+      </div>
+      <nav class="page-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#what">What VR is</a></li>
+          <li><a href="#why">Why it works</a></li>
+          <li><a href="#procedures">For procedures</a></li>
+          <li><a href="#chronic">For chronic pain</a></li>
+          <li><a href="#try">Try it</a></li>
+          <li><a href="#safety">Is it safe?</a></li>
+          <li><a href="#quiz">Quick check</a></li>
+          <li><a href="#faq">Questions</a></li>
+          <li><a href="#parents">For parents</a></li>
+          <li><a href="#evidence">Sources</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+
+      <!-- ===================== HERO ===================== -->
+      <section class="hero" id="top">
+        <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+        <div class="wrap hero-inner">
+          <span class="eyebrow"><span aria-hidden="true">🥽</span> A companion to Pain, Explained</span>
+          <h1>Virtual reality and pain: <em>real tool, honest limits</em></h1>
+          <p class="lede">A headset can genuinely take the edge off a needle, a burn dressing, or a scary procedure — and it may help with chronic pain too. This page shows you how it works, where the science is strong, and where it is still early. No hype.</p>
+          <div class="hero-actions">
+            <a class="button" href="#why">See how it works</a>
+            <a class="button ghost" href="#try">Try a demo</a>
+            <a class="button ghost" href="#evidence">Read the evidence</a>
+          </div>
+          <p class="hero-note">First, the thing that matters most: your pain is real. VR is not a trick to prove it isn't. It is a way to turn the volume down — and understanding it is part of the treatment.</p>
+
+          <div class="summary-card">
+            <h2>The 60-second version</h2>
+            <p>Pain is your body's alarm system. VR does not shut the alarm off. It gives your attention somewhere better to go, so fewer pain signals reach full awareness — like turning down a volume knob.</p>
+            <p>For short, painful procedures, that effect is well studied and helpful. For long-term (chronic) pain, VR is promising but still early, and it works best as one part of a bigger plan — not a cure and not a replacement for your team.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== WHAT VR IS ===================== -->
+      <section id="what">
+        <div class="wrap">
+          <span class="kicker">The basics</span>
+          <h2>What "virtual reality" actually means</h2>
+          <p class="lede measure">Virtual reality (VR) is a headset that fills your eyes and ears with a different place — a beach, a snowy canyon, outer space. When it surrounds you, your brain treats it as somewhere you actually are. That feeling has a name: <strong>presence</strong>.</p>
+
+          <div class="card-grid three">
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">👀</span> It surrounds you</h3>
+              <p>A screen on a tablet is a window. A headset wraps all the way around, so there is no edge to look past. Look left, the world is there too.</p>
+            </div>
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">🎮</span> You can act in it</h3>
+              <p>Many programs let you look around, throw snowballs, or follow a calm breathing guide. Doing something holds your attention harder than just watching.</p>
+            </div>
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">🧠</span> Your brain buys in</h3>
+              <p>Because it feels real, your brain spends attention on the virtual world. Attention is limited — and that is the whole point, as the next section explains.</p>
+            </div>
+          </div>
+
+          <div class="callout idea">
+            <span class="mark" aria-hidden="true">💡</span>
+            <p><strong>Presence is the ingredient.</strong> A boring app in a headset does less than an absorbing one on a screen. The pain relief comes from how <em>immersed</em> you get, not from the gadget itself.<a class="cite" href="#src-15" aria-label="Source 15">15</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== WHY IT WORKS ===================== -->
+      <section id="why">
+        <div class="wrap">
+          <span class="kicker">The science, plainly</span>
+          <h2>Why a game can lower real pain</h2>
+          <p class="lede measure">This is not "mind over matter," and it is not pretending. Here is the actual mechanism, in three moves.</p>
+
+          <div class="card-grid three">
+            <div class="card">
+              <h3>1 · Pain is an alarm</h3>
+              <p>Pain is your nervous system's alarm — a signal that says "pay attention here." Useful in an emergency. But an alarm is a message, not a measure of damage.<a class="cite" href="#src-16" aria-label="Source 16">16</a></p>
+            </div>
+            <div class="card">
+              <h3>2 · Attention is limited</h3>
+              <p>Your brain can only process so much at once. When something big fills your attention, there is less room left to register other signals — including pain.<a class="cite" href="#src-16" aria-label="Source 16">16</a></p>
+            </div>
+            <div class="card">
+              <h3>3 · VR takes the seat</h3>
+              <p>An immersive world grabs a lot of attention. So fewer pain signals reach full awareness. Brain scans show it: during VR, pain-related brain activity actually drops.<a class="cite" href="#src-15" aria-label="Source 15">15</a></p>
+            </div>
+          </div>
+
+          <div class="callout validate">
+            <span class="mark" aria-hidden="true">✓</span>
+            <p><strong>This is measurable, not made up.</strong> In an MRI scanner, VR lowered activity in all five main pain-processing areas of the brain while people felt less pain.<a class="cite" href="#src-15" aria-label="Source 15">15</a> The relief is happening in your nervous system, not in your imagination.</p>
+          </div>
+
+          <!-- Interactive: volume mixer -->
+          <div class="demo-shell" id="mixer">
+            <div class="demo-head">
+              <h3>Interactive · Your pain volume knob</h3>
+              <span class="demo-label">Try it</span>
+            </div>
+            <div class="demo-body">
+              <p class="measure">Pain has a volume knob. Many things nudge it up or down — not just injury. Toggle a few and watch the needle move. VR is one of the dials that turns it <em>down</em>.</p>
+              <div class="mixer">
+                <div class="mixer-controls">
+                  <fieldset>
+                    <legend>Turns the volume down</legend>
+                    <div class="chip-row">
+                      <label class="chip"><input type="checkbox" data-weight="-20" checked /><span>🥽 Immersed in VR</span></label>
+                      <label class="chip"><input type="checkbox" data-weight="-10" /><span>😴 Good sleep</span></label>
+                      <label class="chip"><input type="checkbox" data-weight="-8" /><span>🌬️ Slow breathing</span></label>
+                      <label class="chip"><input type="checkbox" data-weight="-9" /><span>🧩 Understanding your pain</span></label>
+                    </div>
+                  </fieldset>
+                  <fieldset>
+                    <legend>Turns the volume up</legend>
+                    <div class="chip-row">
+                      <label class="chip up"><input type="checkbox" data-weight="14" /><span>😰 Stress or fear</span></label>
+                      <label class="chip up"><input type="checkbox" data-weight="12" /><span>🌙 Rough night's sleep</span></label>
+                      <label class="chip up"><input type="checkbox" data-weight="12" /><span>🔎 Watching the needle</span></label>
+                    </div>
+                  </fieldset>
+                </div>
+                <div class="gauge">
+                  <div class="gauge-bar" aria-hidden="true"><div class="gauge-fill" id="gauge-fill"></div></div>
+                  <p class="gauge-readout" id="gauge-readout" aria-live="polite">50 / 100</p>
+                  <p class="gauge-caption" id="gauge-caption"></p>
+                </div>
+              </div>
+            </div>
+            <div class="demo-note">
+              <p>Honest note: turning the volume down is not the same as switching the alarm off. VR quiets the signal in the moment. The dials you can build into daily life — sleep, calm skills, understanding your pain — are what keep it lower over time.</p>
+            </div>
+          </div>
+
+          <!-- Interactive: pathway diagram -->
+          <div class="demo-shell" id="pathway">
+            <div class="demo-head">
+              <h3>Interactive · Where VR meets the signal</h3>
+              <span class="demo-label">Diagram</span>
+            </div>
+            <div class="demo-body">
+              <p class="measure">A pain signal travels from your body, through a "gate" in the spinal cord, up to the brain. Your brain can send a message <em>back down</em> that turns the gate down — and attention and calm are how it does that. Switch VR on and watch the signals past the gate shrink.</p>
+              <div class="pathway-toggle" role="group" aria-label="Diagram mode">
+                <button type="button" data-mode="alarm" aria-pressed="true">Alarm only</button>
+                <button type="button" data-mode="vr" aria-pressed="false">With VR</button>
+              </div>
+              <svg id="pathway-svg" class="pathway-svg" viewBox="0 0 720 300" role="img" aria-label="Diagram of a pain signal traveling from the body through the spinal cord gate to the brain, with a message from the brain that turns the gate down.">
+                <line class="wire" x1="120" y1="170" x2="330" y2="170" stroke-width="3" />
+                <line class="wire" x1="360" y1="160" x2="560" y2="120" stroke-width="3" />
+                <circle class="signal-dot" cx="170" cy="170" r="9" />
+                <circle class="signal-dot" cx="230" cy="170" r="9" />
+                <circle class="signal-dot" cx="290" cy="170" r="9" />
+                <circle class="signal-dot after-gate" cx="410" cy="152" r="9" />
+                <circle class="signal-dot after-gate" cx="470" cy="140" r="9" />
+                <circle class="signal-dot after-gate" cx="525" cy="128" r="9" />
+                <rect x="30" y="145" width="92" height="50" rx="12" fill="var(--orange-pale)" stroke="var(--orange)" stroke-width="1.5" />
+                <text class="label" x="76" y="167" text-anchor="middle">Body</text>
+                <text class="sublabel" x="76" y="184" text-anchor="middle">signal starts</text>
+                <rect x="300" y="140" width="86" height="60" rx="12" fill="var(--brand-pale)" stroke="var(--brand)" stroke-width="1.5" />
+                <text class="label" x="343" y="164" text-anchor="middle">Gate</text>
+                <text class="sublabel" x="343" y="181" text-anchor="middle">spinal cord</text>
+                <rect x="560" y="70" width="128" height="66" rx="14" fill="var(--purple-pale)" stroke="var(--purple)" stroke-width="1.5" />
+                <text class="label" x="624" y="100" text-anchor="middle">Brain</text>
+                <text class="sublabel" x="624" y="118" text-anchor="middle" id="brain-state">Alarm: loud</text>
+                <path id="descend-arrow" d="M600 136 C 520 210, 430 215, 360 190" fill="none" stroke="var(--brand)" stroke-width="3" stroke-dasharray="6 6" opacity="0.18" marker-end="url(#arrowhead)" />
+                <text class="sublabel" id="descend-label" x="470" y="240" text-anchor="middle" opacity="0.25">attention &amp; calm turn the gate down</text>
+                <defs>
+                  <marker id="arrowhead" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+                    <path d="M0 0 L8 4 L0 8 Z" fill="var(--brand)" />
+                  </marker>
+                </defs>
+              </svg>
+              <ol class="pathway-steps">
+                <li>A signal leaves the body and heads for the spinal cord.</li>
+                <li>At the "gate" in the spinal cord, the signal can be turned up or down before it moves on.</li>
+                <li>The brain reads what gets through and decides how loud the alarm feels.</li>
+                <li>The brain can send a message back down that turns the gate down. <strong>Attention and calm — the things VR provides — are how that happens.</strong> Fewer signals get through, so the alarm feels quieter.</li>
+              </ol>
+            </div>
+            <div class="demo-note">
+              <p>This is a simple picture of a real idea (pain is adjusted on the way up, and the brain talks back down). It is not a full wiring map, and no single nerve equals one feeling.</p>
+            </div>
+          </div>
+
+          <!-- Interactive: attention experiment -->
+          <div class="demo-shell">
+            <div class="demo-head">
+              <h3>Interactive · How full is your attention?</h3>
+              <span class="demo-label">20-second experiment</span>
+            </div>
+            <div class="demo-body">
+              <p class="measure">Prove the "limited attention" idea to yourself. Tap the calm circles for 20 seconds. A quiet ping keeps happening in the corner the whole time. At the end, see how many pings slipped by while you were focused.</p>
+              <canvas id="focus-stage" class="focus-stage" tabindex="0" role="img" aria-label="A play area with drifting circles to tap."></canvas>
+              <div class="focus-hud">
+                <span>Time left: <output id="focus-time">20s</output></span>
+                <span>Circles tapped: <output id="focus-score">0</output></span>
+                <span>Background pings: <output id="focus-pings">0</output></span>
+              </div>
+              <div class="focus-controls">
+                <button type="button" id="focus-start" class="button">Start</button>
+              </div>
+              <div class="focus-result" id="focus-result" aria-live="polite">
+                <p id="focus-result-text"></p>
+              </div>
+            </div>
+            <div class="demo-note">
+              <p>That is distraction analgesia in miniature. The pings did not stop — you just had less attention left to notice them. VR does this on purpose, and much more strongly, during a procedure.<a class="cite" href="#src-16" aria-label="Source 16">16</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PROCEDURES ===================== -->
+      <section id="procedures">
+        <div class="wrap">
+          <span class="kicker">Where the science is strongest</span>
+          <h2>Short, painful procedures</h2>
+          <p class="lede measure">This is VR's home turf: needles, IV lines, burn dressing changes, dental work, and other brief procedures. It is one of the most-studied non-medication tools we have — dozens of trials and several research summaries.<a class="cite" href="#src-3" aria-label="Source 3">3</a></p>
+
+          <div class="card-grid two">
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">💉</span> Needles and IV lines <span class="tag direct">Direct · kids</span></h3>
+              <p>In two randomized trials of kids getting blood draws or IVs, VR lowered pain compared with usual care.<a class="cite" href="#src-4" aria-label="Source 4">4</a> Another trial found VR added on top of the usual comfort steps lowered both pain and anxiety during an IV.<a class="cite" href="#src-5" aria-label="Source 5">5</a></p>
+            </div>
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">❄️</span> Burn care (the "SnowWorld" work) <span class="tag direct">Direct · kids</span></h3>
+              <p>During painful burn physical therapy, an icy VR world cut kids' pain by about a quarter to a half — and the effect held up across repeated days instead of wearing off.<a class="cite" href="#src-6" aria-label="Source 6">6</a> It helped even for children with large, severe burns.<a class="cite" href="#src-7" aria-label="Source 7">7</a></p>
+            </div>
+          </div>
+
+          <div class="callout caution">
+            <span class="mark" aria-hidden="true">⚖️</span>
+            <div>
+              <p><strong>Honest size check.</strong> Some summaries report big effects,<a class="cite" href="#src-1" aria-label="Source 1">1</a> but the most careful review of children's trials rated the evidence low-certainty and would not combine the studies, because VR trials are small and can't be "blinded" — you always know you're wearing a headset.<a class="cite" href="#src-2" aria-label="Source 2">2</a> A fair takeaway: VR reliably gives a <em>real but modest</em> drop, often around 1–2 points on a 10-point scale.<a class="cite" href="#src-4" aria-label="Source 4">4</a></p>
+              <p>And it is not magic hardware. A dull off-the-shelf program did little for teens during burn dressing changes.<a class="cite" href="#src-8" aria-label="Source 8">8</a> We also can't yet say VR beats a good tablet, a favorite video, or a skilled child life specialist.<a class="cite" href="#src-3" aria-label="Source 3">3</a> Use what absorbs <em>you</em> the most.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== CHRONIC ===================== -->
+      <section id="chronic">
+        <div class="wrap">
+          <span class="kicker">Where the science is still early</span>
+          <h2>VR for chronic (long-lasting) pain</h2>
+          <p class="lede measure">Chronic pain is different from a needle. It is not a two-minute spike you distract past — it is an alarm system that has become <strong>sensitized</strong>, meaning it fires too easily and too loudly.<a class="cite" href="#src-11" aria-label="Source 11">11</a> Distraction alone won't retrain that. So for chronic pain, good VR does something bigger than distract.</p>
+
+          <div class="card-grid three">
+            <div class="card">
+              <h3>🎯 Graded exposure</h3>
+              <p>When you fear a movement, you avoid it, and the fear grows. VR can coach that movement inside a game — like reaching in a virtual match — so your system relearns that moving is safe.<a class="cite" href="#src-14" aria-label="Source 14">14</a></p>
+            </div>
+            <div class="card">
+              <h3>🌬️ Skills and biofeedback</h3>
+              <p>Some programs teach calm-body and pain-science skills, sometimes showing your breathing or heart rate live, so the skill is easier to learn and practice.<a class="cite" href="#src-10" aria-label="Source 10">10</a></p>
+            </div>
+            <div class="card">
+              <h3>🧩 Understanding your pain</h3>
+              <p>Learning how pain works is itself a treatment. VR can make that lesson vivid and hands-on, instead of a lecture you forget.<a class="cite" href="#src-12" aria-label="Source 12">12</a></p>
+            </div>
+          </div>
+
+          <div class="callout caution">
+            <span class="mark" aria-hidden="true">🔬</span>
+            <div>
+              <p><strong>Straight talk on the evidence.</strong> The biggest review of VR for kids' pain found dozens of studies for procedures but only a handful for chronic pain.<a class="cite" href="#src-9" aria-label="Source 9">9</a> The direct pediatric work is mostly small pilots — for example, a 10-person study using VR plus biofeedback for chronic headaches showed promise, but the authors themselves called for real trials.<a class="cite" href="#src-10" aria-label="Source 10">10</a> Expert groups agree it is promising but not proven yet.<a class="cite" href="#src-13" aria-label="Source 13">13</a></p>
+              <p>Most of the stronger evidence is from <em>adults</em>. A skills-based home VR program helped adults with chronic low back pain in a well-designed trial<a class="cite" href="#src-12" aria-label="Source 12">12</a> — encouraging, but adults are not teens, so it counts as indirect support.</p>
+            </div>
+          </div>
+
+          <div class="callout validate">
+            <span class="mark" aria-hidden="true">🌱</span>
+            <p><strong>The honest hope.</strong> A nervous system that learned to be loud can learn to be quieter — that is neuroplasticity, and it runs both directions. VR may become a helpful <em>part</em> of that retraining. It is a tool in the plan, alongside pacing, movement, sleep, and skills — not a cure, and not a reason to stop the rest of your care. Progress is gradual and bumpy, and that is normal.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TRY IT ===================== -->
+      <section id="try">
+        <div class="wrap">
+          <span class="kicker">A small taste</span>
+          <h2>Look around a calm place</h2>
+          <p class="lede measure">This is a flat, gentle preview — a real headset would surround you completely, which is what makes VR work. Drag to look around, or use the arrow keys. Pick a scene.</p>
+
+          <div class="pano-stage" id="pano-stage" tabindex="0" role="img" aria-label="A calm, draggable landscape you can look around.">
+            <canvas></canvas>
+            <span class="pano-hint" aria-hidden="true">Drag to look around ↔</span>
+          </div>
+          <div class="pano-buttons" role="group" aria-label="Choose a scene">
+            <button type="button" class="icon-button" data-scene="beach" aria-pressed="true">🏖️ Beach</button>
+            <button type="button" class="icon-button" data-scene="snow" aria-pressed="false">❄️ Snow</button>
+            <button type="button" class="icon-button" data-scene="space" aria-pressed="false">🌌 Space</button>
+          </div>
+          <div class="callout idea" style="margin-top: 1.6rem;">
+            <span class="mark" aria-hidden="true">✳️</span>
+            <p>If motion bothers you, turn on <strong>Calm motion</strong> at the top of the page — the scene will stop drifting on its own and only move when you do. That same "stop if it feels off" rule matters with a real headset too.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== SAFETY ===================== -->
+      <section id="safety">
+        <div class="wrap">
+          <span class="kicker">Straight answers</span>
+          <h2>Is VR safe to use?</h2>
+          <p class="lede measure">For short, supervised use in a clinic, the research says VR is low-risk. That is reassuring — but here is the honest, specific picture, including what we still don't know.<a class="cite" href="#src-18" aria-label="Source 18">18</a></p>
+
+          <div class="card-grid two">
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">🤢</span> Feeling queasy (cybersickness)</h3>
+              <p>The most common real side effect. It is usually mild — a bit of nausea, dizziness, or eye tiredness — and affects maybe 1 in 10 to a small degree.<a class="cite" href="#src-18" aria-label="Source 18">18</a> The fix is simple: take the headset off. It passes.</p>
+            </div>
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">👁️</span> Will it hurt my eyes?</h3>
+              <p>When 4–10 year-olds used a headset, researchers found no change in their vision or eye alignment afterward.<a class="cite" href="#src-19" aria-label="Source 19">19</a> The "age 13+" labels are careful defaults, not proof of harm. Long-term daily use in kids simply hasn't been studied yet.</p>
+            </div>
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">⚡</span> What about seizures?</h3>
+              <p>Specialists reviewing the evidence rated the seizure risk from VR as low, even for kids with photosensitive epilepsy.<a class="cite" href="#src-20" aria-label="Source 20">20</a> If you have a seizure condition, tell your team first — sensible caution, not a scare.</p>
+            </div>
+            <div class="card">
+              <h3><span class="glyph" aria-hidden="true">🧼</span> Is a shared headset clean?</h3>
+              <p>Hospitals wipe headsets and often use disposable liners between patients. There isn't much published research on this yet, so it's fair to ask your clinic how they clean theirs.<a class="cite" href="#src-21" aria-label="Source 21">21</a></p>
+            </div>
+          </div>
+
+          <div class="callout safety">
+            <span class="mark" aria-hidden="true">🚑</span>
+            <div>
+              <p><strong>The rule that always wins.</strong> VR is for comfort, not for hiding a problem. New pain, pain that is different or worse, or pain in a new place still needs to be checked by a person — a headset never replaces that. And if VR makes you feel sick or uneasy, stop; there's no prize for pushing through.</p>
+              <p>For real emergencies, see the <a href="../index.html#/safety">safety page on the main guide</a>. In the US or Canada you can call or text <strong>988</strong> for a mental-health crisis.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== QUIZ ===================== -->
+      <section id="quiz">
+        <div class="wrap">
+          <span class="kicker">Quick check</span>
+          <h2>Myth or fact?</h2>
+          <p class="lede measure">Three fast ones. Pick an answer to see why.</p>
+
+          <div class="quiz-item" data-correct="myth">
+            <p class="q">"If VR lowers your pain, the pain must not have been real."</p>
+            <div class="quiz-buttons">
+              <button type="button" data-choice="fact">Fact</button>
+              <button type="button" data-choice="myth">Myth</button>
+            </div>
+            <div class="quiz-answer">
+              <p><strong class="quiz-verdict"></strong> Real pain responds to attention. Brain scans show VR lowers actual pain-processing activity.<a class="cite" href="#src-15" aria-label="Source 15">15</a> Distraction working is proof your alarm system is normal, not proof you were faking.</p>
+            </div>
+          </div>
+
+          <div class="quiz-item" data-correct="myth">
+            <p class="q">"VR is proven to cure chronic pain."</p>
+            <div class="quiz-buttons">
+              <button type="button" data-choice="fact">Fact</button>
+              <button type="button" data-choice="myth">Myth</button>
+            </div>
+            <div class="quiz-answer">
+              <p><strong class="quiz-verdict"></strong> For chronic pain, VR is promising but still early, especially in kids and teens.<a class="cite" href="#src-9" aria-label="Source 9">9</a> It may help as part of a plan. Nobody can honestly promise a cure from a headset.</p>
+            </div>
+          </div>
+
+          <div class="quiz-item" data-correct="fact">
+            <p class="q">"A more absorbing program works better than a fancier headset."</p>
+            <div class="quiz-buttons">
+              <button type="button" data-choice="fact">Fact</button>
+              <button type="button" data-choice="myth">Myth</button>
+            </div>
+            <div class="quiz-answer">
+              <p><strong class="quiz-verdict"></strong> The relief comes from how immersed you get.<a class="cite" href="#src-15" aria-label="Source 15">15</a> A dull program did little in one burn study,<a class="cite" href="#src-8" aria-label="Source 8">8</a> so what pulls your attention in matters more than the price tag.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FAQ ===================== -->
+      <section id="faq">
+        <div class="wrap">
+          <span class="kicker">Questions teens ask</span>
+          <h2>The honest FAQ</h2>
+          <div class="faq">
+            <details>
+              <summary>Does VR actually lower pain, or just distract me from it?</summary>
+              <div class="faq-body"><p>Both — and the distraction <em>is</em> the mechanism. Your attention is limited, so filling it with a vivid world leaves less capacity to process pain. That is not a mind-trick; brain scans show the change.<a class="cite" href="#src-15" aria-label="Source 15">15</a></p></div>
+            </details>
+            <details>
+              <summary>Will it work the first time, every time?</summary>
+              <div class="faq-body"><p>Often it helps, but not always, and not for everyone equally. Effects are usually modest — a real dent, not total numbing.<a class="cite" href="#src-4" aria-label="Source 4">4</a> The more the program pulls you in, the better your odds.</p></div>
+            </details>
+            <details>
+              <summary>Can VR replace my pain medicine or my physical therapy?</summary>
+              <div class="faq-body"><p>No. Think of VR as a helper that sits <em>alongside</em> your care, not a swap for it. Never change medicines on your own — that's a conversation with your team. For how treatments fit together, see the <a href="../index.html#/treatment">treatment section of the main guide</a>.</p></div>
+            </details>
+            <details>
+              <summary>Is VR addictive?</summary>
+              <div class="faq-body"><p>Using a headset for a procedure or a skills program is not the same as compulsive gaming. There's no sign that clinical VR for pain causes addiction. As with any screen, balance matters — but this use is short and has a purpose.</p></div>
+            </details>
+            <details>
+              <summary>Can I just use my own headset at home?</summary>
+              <div class="faq-body"><p>A home headset can be great for relaxation or a calm scene. But "medical" VR programs — the graded-exposure and skills ones — are meant to be set up with your team so they match your goals.<a class="cite" href="#src-13" aria-label="Source 13">13</a> Ask your clinician what fits you.</p></div>
+            </details>
+            <details>
+              <summary>What if it makes me feel sick or weird?</summary>
+              <div class="faq-body"><p>Take it off — the queasy feeling fades quickly.<a class="cite" href="#src-18" aria-label="Source 18">18</a> Tell whoever is with you. Stopping early is a totally fine choice, and it doesn't mean VR "failed."</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== PARENTS ===================== -->
+      <section id="parents" class="parents">
+        <div class="wrap">
+          <span class="kicker">For parents &amp; caregivers</span>
+          <h2>What a parent should know</h2>
+          <p class="lede measure">A candid summary for the adult helping a child through pain — what is evidence-based, what is still emerging, and how to think about it without hype or dismissal.</p>
+
+          <div class="qa-block">
+            <h3>Is this a real treatment or a toy?</h3>
+            <p>Both framings miss it. For acute procedural pain, VR is a genuine, evidence-supported non-pharmacologic analgesic: multiple randomized trials and systematic reviews show reduced pain and anxiety during needle procedures and burn care.<a class="cite" href="#src-1" aria-label="Source 1">1</a><a class="cite" href="#src-6" aria-label="Source 6">6</a> It is not a gimmick. But it is also not a cure or a standalone therapy — it works by redirecting a limited attentional system, confirmed on functional MRI.<a class="cite" href="#src-15" aria-label="Source 15">15</a></p>
+          </div>
+
+          <div class="qa-block">
+            <h3>How strong is the evidence, really?</h3>
+            <p>Stronger for procedures than for chronic pain. Effect estimates for procedural pain range from modest to large, but the most rigorous appraisal — a Cochrane review — rated certainty low to very low, chiefly because trials are small and cannot be blinded (everyone knows they're wearing a headset), which inflates apparent benefit.<a class="cite" href="#src-2" aria-label="Source 2">2</a> A reasonable expectation is a real but moderate reduction, roughly 1–2 points on a 10-point scale, rather than elimination of pain.<a class="cite" href="#src-4" aria-label="Source 4">4</a></p>
+          </div>
+
+          <div class="qa-block">
+            <h3>What about my child's chronic pain?</h3>
+            <p>Here the honesty has to be sharper. A 2025 evidence map of pediatric VR pain research found only six chronic-pain studies against dozens for acute pain; the direct pediatric work is largely small pilots.<a class="cite" href="#src-9" aria-label="Source 9">9</a><a class="cite" href="#src-10" aria-label="Source 10">10</a> Interdisciplinary experts describe the field as promising but immature, calling for standardized outcomes and rigorous trials.<a class="cite" href="#src-13" aria-label="Source 13">13</a> The best-designed chronic-pain VR trials to date are in adults.<a class="cite" href="#src-12" aria-label="Source 12">12</a> So for a young person with chronic pain, VR may be a reasonable <em>adjunct</em> that supports the real work — graded return to activity, pacing, sleep, and pain-science education — but it is not a substitute for that rehabilitation, and it should not delay it.</p>
+          </div>
+
+          <div class="qa-block">
+            <h3>Function first — where VR fits</h3>
+            <p>The counterintuitive core of pediatric pain rehab is that function returns first and pain fades behind it; waiting for zero pain before resuming life inverts the treatment. VR's role in chronic pain is most promising precisely when it serves function — coaching a feared movement, making relaxation skills learnable, teaching how pain works — not when it is used only to escape sensation. Frame it for your child as practice, not as a painkiller.</p>
+          </div>
+
+          <div class="qa-block">
+            <h3>Is it safe, and what should I ask?</h3>
+            <p>In short, supervised clinical use, VR appears low-risk; the main real effect is mild, transient cybersickness, resolved by removing the headset.<a class="cite" href="#src-18" aria-label="Source 18">18</a> A direct study of young children found no measurable change in vision after use, so manufacturer age labels are precautionary rather than evidence of harm; long-term repeated use in children is simply unstudied.<a class="cite" href="#src-19" aria-label="Source 19">19</a> Seizure risk is rated low even in photosensitive epilepsy, though disclosing any seizure disorder is wise.<a class="cite" href="#src-20" aria-label="Source 20">20</a> Fair questions for the clinic: How is the headset cleaned between patients?<a class="cite" href="#src-21" aria-label="Source 21">21</a> Is the program purpose-built or off-the-shelf? What are we hoping it does for my child specifically?</p>
+          </div>
+
+          <div class="qa-block">
+            <h3>Your calm is part of the treatment</h3>
+            <p>A caregiver's steadiness measurably shapes a child's pain experience. Introduce VR with matter-of-fact confidence rather than as a last resort or a test. Praise engagement and effort, not stoicism. And keep the standing safety rule visible: new, different, or worsening pain is always re-evaluated by a clinician — VR is comfort, never a way to talk anyone out of a symptom that deserves attention.</p>
+          </div>
+
+          <dl class="glossary">
+            <dt>Presence</dt>
+            <dd>The felt sense of really being inside the virtual place. It is the ingredient that drives pain relief — more presence, more effect.</dd>
+            <dt>Central sensitization</dt>
+            <dd>A nervous system that has become over-sensitive, amplifying signals so ordinary input can genuinely hurt. It is a real, described mechanism — not imagination — and, crucially, it is changeable.</dd>
+            <dt>Neuroplasticity</dt>
+            <dd>The nervous system's ability to change with training. It is why a sensitized system can be retrained toward quieter — the basis for hope in chronic-pain treatment.</dd>
+            <dt>Graded exposure</dt>
+            <dd>Gradually and safely re-entering feared movements or activities so the alarm relearns they are not dangerous. Some VR programs deliver this inside a game.</dd>
+            <dt>Distraction analgesia</dt>
+            <dd>Pain relief produced by occupying attention. Because attention is limited, a compelling task leaves less capacity to process pain signals.</dd>
+            <dt>Cybersickness</dt>
+            <dd>Motion-sickness-like symptoms (nausea, dizziness) some people feel in VR. Usually mild and quickly resolved by removing the headset.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <!-- ===================== EVIDENCE / SOURCES ===================== -->
+      <section id="evidence">
+        <div class="wrap">
+          <span class="kicker">How we know this</span>
+          <h2>Sources &amp; evidence</h2>
+          <p class="lede measure">Every claim on this page links to one of these. Each card names the population studied, how directly it applies to teens, and an honest limitation. Filter by topic.</p>
+
+          <div class="filter-row" role="group" aria-label="Filter sources by topic">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="procedural" aria-pressed="false">Procedures</button>
+            <button type="button" data-filter="chronic" aria-pressed="false">Chronic pain</button>
+            <button type="button" data-filter="mechanism" aria-pressed="false">How it works</button>
+            <button type="button" data-filter="safety" aria-pressed="false">Safety</button>
+          </div>
+          <p class="evidence-count" id="evidence-count" aria-live="polite"></p>
+
+          <div class="evidence-grid">
+
+            <article class="evidence-card" id="src-1" data-cat="procedural">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">Meta-analysis</span></div>
+              <p class="claim">1 · Immersive VR produced large pooled reductions in procedural pain and anxiety across children's trials.</p>
+              <p class="meta">Eijlers R, et al. Systematic Review and Meta-analysis of Virtual Reality in Pediatrics: Effects on Pain and Anxiety. <em>Anesthesia &amp; Analgesia.</em> 2019. PMID 31136330. · 17 studies; patients ≤21 during venous access, dental, burn, and oncology procedures.</p>
+              <p class="limit"><strong>Limit:</strong> Very wide confidence intervals and small unblinded trials; the large effect likely overstates the true benefit.</p>
+            </article>
+
+            <article class="evidence-card" id="src-2" data-cat="procedural">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">Cochrane review</span></div>
+              <p class="claim">2 · A Cochrane review found VR mostly favorable for children's acute pain, but rated all evidence low to very-low certainty and would not pool it.</p>
+              <p class="meta">Lambert V, et al. Virtual reality distraction for acute pain in children. <em>Cochrane Database of Systematic Reviews.</em> 2020. PMID 33089901. · 17 RCTs, 1,008 children aged 4–18.</p>
+              <p class="limit"><strong>Limit:</strong> Too heterogeneous to combine; high performance/detection bias because VR cannot be blinded.</p>
+            </article>
+
+            <article class="evidence-card" id="src-3" data-cat="procedural">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">Meta-analysis</span></div>
+              <p class="claim">3 · Digital distraction (VR and video games) gave a modest, clinically meaningful reduction in children's procedural pain — but wasn't shown to beat cheaper distraction.</p>
+              <p class="meta">Gates M, et al. Digital Technology Distraction for Acute Pain in Children: A Meta-analysis. <em>Pediatrics.</em> 2020. PMID 31969473. · 106 studies, 7,820 children.</p>
+              <p class="limit"><strong>Limit:</strong> Pools all digital distractors, not VR alone; few head-to-head trials against a tablet or a child life specialist.</p>
+            </article>
+
+            <article class="evidence-card" id="src-4" data-cat="procedural">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">2 RCTs</span></div>
+              <p class="claim">4 · In two randomized trials of needle procedures, VR significantly reduced children's pain versus standard care.</p>
+              <p class="meta">Chan E, et al. Virtual Reality for Pediatric Needle Procedural Pain: Two Randomized Clinical Trials. <em>Journal of Pediatrics.</em> 2019. PMID 31047650. · 254 children aged 4–11 (ED and outpatient lab).</p>
+              <p class="limit"><strong>Limit:</strong> Unblinded self-report; absolute reductions were modest (~1.4–1.8 on a 10-point scale).</p>
+            </article>
+
+            <article class="evidence-card" id="src-5" data-cat="procedural">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">RCT</span></div>
+              <p class="claim">5 · VR added to standard care lowered both pain and anxiety during IV catheter placement, with caregiver and clinician ratings agreeing.</p>
+              <p class="meta">Gold JI, et al. Effect of an Immersive VR Intervention on Pain and Anxiety Associated With Peripheral IV Catheter Placement. <em>JAMA Network Open.</em> 2021. PMID 34432011. · 107 patients aged 10–21.</p>
+              <p class="limit"><strong>Limit:</strong> Single center; baseline differences favored the VR group, complicating interpretation.</p>
+            </article>
+
+            <article class="evidence-card" id="src-6" data-cat="procedural">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">RCT (crossover)</span></div>
+              <p class="claim">6 · In the SnowWorld burn work, VR during painful burn physical therapy cut children's pain by ~27–44%, and the effect lasted across repeated days.</p>
+              <p class="meta">Schmitt YS, et al. A randomized, controlled trial of immersive virtual reality analgesia, during physical therapy for pediatric burns. <em>Burns.</em> 2011. PMID 20692769. · 54 burn inpatients aged 6–19.</p>
+              <p class="limit"><strong>Limit:</strong> Unblinded self-report; benefit was on pain experience only, not on range of motion.</p>
+            </article>
+
+            <article class="evidence-card" id="src-7" data-cat="procedural">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">RCT</span></div>
+              <p class="claim">7 · Even for children with large, severe burns, adding VR during wound debridement significantly reduced worst-pain intensity.</p>
+              <p class="meta">Hoffman HG, et al. Virtual Reality Analgesia for Children With Large Severe Burn Wounds During Burn Wound Debridement. <em>Frontiers in Virtual Reality.</em> 2020. PMID 33585833. · 50 children aged 6–17.</p>
+              <p class="limit"><strong>Limit:</strong> Several secondary measures were nonsignificant beyond day 1; single specialized burn center.</p>
+            </article>
+
+            <article class="evidence-card" id="src-8" data-cat="procedural">
+              <div class="tags"><span class="tag safety-tag">Counterpoint</span><span class="tag mixed">RCT</span></div>
+              <p class="claim">8 · An honest null: off-the-shelf (not purpose-built) VR did not beat standard distraction for teens' self-reported pain during burn dressing changes.</p>
+              <p class="meta">Kipping B, et al. Virtual reality for acute pain reduction in adolescents undergoing burn wound care. <em>Burns.</em> 2012. PMID 22348801. · 41 adolescents aged 11–17.</p>
+              <p class="limit"><strong>Limit:</strong> Small and used generic content, so it may understate what tailored, immersive VR can do — but the main outcome was null.</p>
+            </article>
+
+            <article class="evidence-card" id="src-9" data-cat="chronic">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">Evidence map</span></div>
+              <p class="claim">9 · The largest pediatric VR-pain evidence map found only 6 chronic-pain studies (vs. 84 for acute); all 6 were positive but small and at risk of bias.</p>
+              <p class="meta">Hess CW, et al. Extended Reality (XR) in Pediatric Acute and Chronic Pain: Systematic Review and Evidence Gap Map. <em>JMIR Pediatrics &amp; Parenting.</em> 2025. PMID 40194270. · 90 studies, ages 0–18.</p>
+              <p class="limit"><strong>Limit:</strong> Chronic-pain data are minimal; the positive signal is low-certainty and blinding is inherently difficult.</p>
+            </article>
+
+            <article class="evidence-card" id="src-10" data-cat="chronic">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag safety-tag">Pilot (n=10)</span></div>
+              <p class="claim">10 · A VR-plus-biofeedback program was feasible for children with chronic headache and was linked to better pain, function, and quality of life at 1 and 3 months.</p>
+              <p class="meta">Shiri S, et al. A virtual reality system combined with biofeedback for treating pediatric chronic headache — a pilot study. <em>Pain Medicine.</em> 2013. PMID 23659372. · 10 children (9 completed).</p>
+              <p class="limit"><strong>Limit:</strong> Tiny, single-arm, uncontrolled pilot; the authors themselves call for randomized trials before claiming efficacy.</p>
+            </article>
+
+            <article class="evidence-card" id="src-11" data-cat="chronic mechanism">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag indirect">Narrative review</span></div>
+              <p class="claim">11 · A review argued immersive VR's presence and embodiment could provide a supportive environment for pediatric pain rehabilitation — while cautioning it is powerful and should be used carefully.</p>
+              <p class="meta">Won AS, et al. Immersive Virtual Reality for Pediatric Pain. <em>Children (Basel).</em> 2017. PMID 28644422. · Review of procedural, acute, chronic, and rehab uses.</p>
+              <p class="limit"><strong>Limit:</strong> Narrative (non-systematic); chronic-pain and rehab uses are framed as rationale and early promise, not proven by controlled trials.</p>
+            </article>
+
+            <article class="evidence-card" id="src-12" data-cat="chronic mechanism">
+              <div class="tags"><span class="tag indirect">Indirect · adults</span><span class="tag mixed">RCT (sham-controlled)</span></div>
+              <p class="claim">12 · A skills-based, at-home VR program (pain education, relaxation, CBT-style skills) beat a sham VR control for adults' chronic low back pain over 8 weeks.</p>
+              <p class="meta">Garcia LM, et al. An 8-Week Self-Administered At-Home Behavioral Skills-Based Virtual Reality Program for Chronic Low Back Pain. <em>JMIR.</em> 2021. PMID 33484240. · 179 adults (mean age 51.5).</p>
+              <p class="limit"><strong>Limit:</strong> Adults, not children; self-selected online sample, industry-sponsored, durability beyond 8 weeks untested.</p>
+            </article>
+
+            <article class="evidence-card" id="src-13" data-cat="chronic">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag safety-tag">Position paper</span></div>
+              <p class="claim">13 · An interdisciplinary expert group called VR/AR for youth chronic pain promising but immature, urging standardized outcomes and rigorous evaluation before wide use.</p>
+              <p class="meta">Logan DE, et al. Leveraging Virtual and Augmented Reality to Combat Chronic Pain in Youth: Position Paper From INOVATE-Pain. <em>JMIR.</em> 2021. PMID 33667177. · Expert consensus (16 participants).</p>
+              <p class="limit"><strong>Limit:</strong> Expert opinion and roadmap, not efficacy data; explicitly describes the field as young.</p>
+            </article>
+
+            <article class="evidence-card" id="src-14" data-cat="chronic mechanism">
+              <div class="tags"><span class="tag indirect">Indirect · adults</span><span class="tag mixed">RCT (feasibility)</span></div>
+              <p class="claim">14 · A VR graded-exposure prototype (virtual dodgeball) was safe and increased spinal movement in people who fear moving — illustrating the fear-avoidance logic behind VR rehab.</p>
+              <p class="meta">Thomas JS, et al. Feasibility and Safety of a Virtual Reality Dodgeball Intervention for Chronic Low Back Pain. <em>The Journal of Pain.</em> 2016. PMID 27616607. · 52 adults with chronic low back pain.</p>
+              <p class="limit"><strong>Limit:</strong> Adults; a brief 3-day dose; movement gains didn't transfer outside the game and fear didn't significantly change — mechanism, not proven therapy.</p>
+            </article>
+
+            <article class="evidence-card" id="src-15" data-cat="mechanism">
+              <div class="tags"><span class="tag indirect">Indirect · mechanism</span><span class="tag mixed">fMRI study</span></div>
+              <p class="claim">15 · Brain imaging showed VR reduced subjective pain and lowered activity in all five main pain-processing regions — direct evidence VR modulates pain in the nervous system.</p>
+              <p class="meta">Hoffman HG, et al. Modulation of thermal pain-related brain activity with virtual reality: evidence from fMRI. <em>NeuroReport.</em> 2004. PMID 15167542. · Healthy volunteers, experimental heat pain.</p>
+              <p class="limit"><strong>Limit:</strong> Experimentally induced acute pain in healthy adults, not chronic pain and not children — a mechanism bridge, not a clinical result.</p>
+            </article>
+
+            <article class="evidence-card" id="src-16" data-cat="mechanism">
+              <div class="tags"><span class="tag indirect">Indirect · mechanism</span><span class="tag indirect">Review</span></div>
+              <p class="claim">16 · Across clinical and lab studies, VR distraction cut procedural pain by roughly 35–50% and lowered pain-related brain activity — supporting the "limited attention" model.</p>
+              <p class="meta">Hoffman HG, et al. Virtual reality as an adjunctive non-pharmacologic analgesic for acute burn pain during medical procedures. <em>Annals of Behavioral Medicine.</em> 2011. PMID 21264690. · Mostly adult (some pediatric) burn patients plus lab studies.</p>
+              <p class="limit"><strong>Limit:</strong> Acute procedural pain via distraction, largely from one research group; does not establish benefit for chronic pain.</p>
+            </article>
+
+            <article class="evidence-card" id="src-18" data-cat="safety">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">Systematic review</span></div>
+              <p class="claim">18 · A dedicated safety review of VR in children found only mild cybersickness, transient double vision in kids with pre-existing amblyopia, and no excess adverse events versus control.</p>
+              <p class="meta">Bexson C, et al. Safety of virtual reality use in children: a systematic review. <em>European Journal of Pediatrics.</em> 2024. PMID 38466416. · 26 studies, children under 14.</p>
+              <p class="limit"><strong>Limit:</strong> Safety was reported sparsely and inconsistently, so rare or delayed harms can't be fully ruled out.</p>
+            </article>
+
+            <article class="evidence-card" id="src-19" data-cat="safety">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag mixed">Before-after trial</span></div>
+              <p class="claim">19 · Testing the "age 13+" warnings directly, 4–10 year-olds used a headset with no change in vision, refraction, eye alignment, or 3D vision; only small, temporary discomfort.</p>
+              <p class="meta">Tychsen L, Foeller P. Effects of Immersive VR Headset Viewing on Young Children. <em>American Journal of Ophthalmology.</em> 2019. PMID 31377280. · 50 healthy children aged 4–10.</p>
+              <p class="limit"><strong>Limit:</strong> Single-day exposure in healthy kids; says nothing about long-term or repeated use, or children with significant eye or neurological conditions.</p>
+            </article>
+
+            <article class="evidence-card" id="src-20" data-cat="safety">
+              <div class="tags"><span class="tag direct">Direct · kids</span><span class="tag indirect">Perspective</span></div>
+              <p class="claim">20 · Pediatric ophthalmology and epilepsy specialists concluded the risk of photosensitive seizures from VR is low — even in children with photosensitive epilepsy.</p>
+              <p class="meta">Tychsen L, Thio LL. Concern of Photosensitive Seizures Evoked by 3D Video Displays or VR Headsets in Children: Current Perspective. <em>Eye and Brain.</em> 2020. PMID 32104130.</p>
+              <p class="limit"><strong>Limit:</strong> Narrative review extrapolating from 3D-display data; caution is still reasonable for known photosensitive epilepsy.</p>
+            </article>
+
+            <article class="evidence-card" id="src-21" data-cat="safety">
+              <div class="tags"><span class="tag indirect">Indirect · setting</span><span class="tag indirect">Guideline report</span></div>
+              <p class="claim">21 · Published research on cleaning shared headsets is thin; one report describes developing a formal infection-prevention guideline for disinfecting head-mounted displays in health settings.</p>
+              <p class="meta">Moore N, et al. Innovation During a Pandemic: Developing a Guideline for Infection Prevention and Control to Support Education Through Virtual Reality. <em>Frontiers in Digital Health.</em> 2021. PMID 34713100.</p>
+              <p class="limit"><strong>Limit:</strong> Written for clinical education, not patient care; no microbiology outcomes — hospital hygiene rests on local protocols, so it's fair to ask your clinic.</p>
+            </article>
+
+          </div>
+
+          <div class="care-box">
+            <h3>My care team</h3>
+            <div class="fill-line"><span>Clinician / clinic:</span><i></i></div>
+            <div class="fill-line"><span>Phone:</span><i></i></div>
+            <div class="fill-line"><span>Next appointment:</span><i></i></div>
+            <div class="fill-line"><span>Ask about VR for:</span><i></i></div>
+            <p class="care-note">Print this page to keep the box. Nothing you write is saved online — this page has no accounts, no analytics, and no server that could see your answers.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div>
+          <p><strong>Pain, Explained · VR</strong> is a companion to the main teen guide. It is education, not medical advice, and it cannot diagnose you or tell you what to do about your own pain or medicines. For anything about your specific situation, talk with your care team.</p>
+          <p>Evidence links point to real, published studies (with PubMed IDs) that were checked for this draft. Certainty is described honestly: strong for procedures, early for chronic pain. Reverify links and safety numbers before any public release.</p>
+        </div>
+        <nav class="footer-links" aria-label="Related pages">
+          <a href="../index.html">← Back to Pain, Explained</a>
+          <a href="../index.html#/treatment">Treatments overview</a>
+          <a href="../index.html#/safety">Safety &amp; emergencies</a>
+          <a href="../index.html#/sources">Main evidence catalog</a>
+          <a href="#top">Back to top ↑</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

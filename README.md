@@ -54,9 +54,16 @@ src/
   styles.css                 Design system, responsive and print styles
   App.test.tsx               Interaction and privacy behavior checks
 scripts/audit.mjs            Static integrity checks
+public/vr/                   Standalone "Virtual reality & pain" companion page
 review-package/              Clinical, evidence, accessibility, and co-design handoff
 docs/                        Production build, served by GitHub Pages
 ```
+
+## Virtual reality companion page
+
+`public/vr/` is a self-contained, framework-free companion page — *"Virtual reality & pain: real tool, honest limits"* — reachable from the main site footer and served at `/#` → `vr/` (for example `https://<host>/vr/`). Vite copies `public/` verbatim into `docs/` on build, so `npm run build` ships it to `docs/vr/` automatically.
+
+It reuses the main design system (same tokens, light/dark, text-size, and reduced-motion controls) and adds original, dependency-free interactive demos in vanilla JavaScript: a pain "volume knob" mixer, a 20-second limited-attention experiment, a toggleable spinal-gate pathway diagram, and a drag-to-look panorama. Every claim links to a numbered, filterable evidence card. All 21 citations are real, published studies (PubMed IDs included) and were checked for this draft; certainty is stated honestly — strong for procedural/acute pain, deliberately early and adjunctive for chronic pain. The page is teen-first with a candid parents-and-caregivers section, keeps the education-not-advice boundary and a no-JavaScript emergency fallback, and stores no health answers. Like the rest of the site, it is a draft awaiting clinical and teen review before public release; reverify evidence links and safety numbers before release.
 
 ## Editing evidence and content
 
